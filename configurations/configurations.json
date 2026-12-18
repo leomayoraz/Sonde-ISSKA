@@ -3,7 +3,7 @@
     "nom": "Stations de mesure ISSKA",
     "etatParDefaut": "Actif",
     "tableBaserow": 653111,
-    "fichierDonnees": "../data/stations.json",
+    "fichierDonnees": "data/stations.json",
     "fichierSortie": "data/stations.json",
     "centreInitial": [46.8, 8.2],
     "zoomInitial": 8,
