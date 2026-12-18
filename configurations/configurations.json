@@ -60,8 +60,8 @@
     "champsPopup": [
       {"cle": "nom", "libelle": "Nom"},
       {"cle": "site", "libelle": "Site"},
-      {"cle": "coordX", "libelle": "Coord. Est LV95 [m]"},
-      {"cle": "coordY", "libelle": "Coord. Nord LV95 [m]"},
+      {"cle": "coordXSource", "libelle": "Coord. Est LV95 [m]"},
+      {"cle": "coordYSource", "libelle": "Coord. Nord LV95 [m]"},
       {"cle": "altitude", "libelle": "Altitude"},
       {"cle": "description", "libelle": "Description"},
       {"cle": "dateMiseEnPlace", "libelle": "Date mise en place station"},
