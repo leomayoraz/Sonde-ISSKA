@@ -8,17 +8,17 @@ from pyproj import Transformer
 
 
 # ============================================================
-# 1. CHARGEMENT DE LA CONFIGURATION
+# 1. CONFIGURATION
 # ============================================================
 
 RACINE = Path(__file__).resolve().parent.parent
 
-FICHIER_CONFIG = RACINE / "configurations" / "configurations.json"
-
-with open(FICHIER_CONFIG, "r", encoding="utf-8") as fichier:
-    CONFIGURATIONS = json.load(fichier)
-
-config = CONFIGURATIONS["sonde"]
+with open(
+    RACINE / "configurations" / "configurations.json",
+    "r",
+    encoding="utf-8"
+) as fichier:
+    config = json.load(fichier)["sonde"]
 
 
 # ============================================================
@@ -39,12 +39,9 @@ if not TOKEN:
 
 colonnes = config["colonnes"]
 
-# Correspondance entre les clés internes et les champs Baserow
-EXPORT_FIELDS = list(colonnes.values())
-
 
 # ============================================================
-# 3. CONVERSION DES COORDONNÉES
+# 3. CONVERSION LV95 -> WGS84
 # ============================================================
 
 transformer = Transformer.from_crs(
@@ -55,7 +52,7 @@ transformer = Transformer.from_crs(
 
 
 # ============================================================
-# 4. NORMALISATION DES VALEURS BASEROW
+# 4. NORMALISATION DES VALEURS
 # ============================================================
 
 def get_value(value):
@@ -67,6 +64,7 @@ def get_value(value):
         return [get_value(item) for item in value]
 
     if isinstance(value, dict):
+
         if "value" in value:
             return get_value(value["value"])
 
@@ -79,7 +77,7 @@ def get_value(value):
 
 
 # ============================================================
-# 5. RÉCUPÉRATION DES LIGNES BASEROW
+# 5. RÉCUPÉRATION DES DONNÉES BASEROW
 # ============================================================
 
 def fetch_rows():
@@ -104,14 +102,24 @@ def fetch_rows():
 
 
 # ============================================================
-# 6. CONVERSION DES COORDONNÉES LV95
+# 6. CONVERSION DES COORDONNÉES
 # ============================================================
 
 def convertir_coordonnees(item):
 
     try:
-        x = float(str(item["Coord. Est LV95 [m]"]).strip().replace(",", "."))
-        y = float(str(item["Coord. Nord LV95 [m]"]).strip().replace(",", "."))
+
+        x = float(
+            str(item[colonnes["coordX"]])
+            .strip()
+            .replace(",", ".")
+        )
+
+        y = float(
+            str(item[colonnes["coordY"]])
+            .strip()
+            .replace(",", ".")
+        )
 
         longitude, latitude = transformer.transform(x, y)
 
@@ -119,6 +127,7 @@ def convertir_coordonnees(item):
         item["latitude"] = latitude
 
     except (KeyError, TypeError, ValueError):
+
         item["longitude"] = None
         item["latitude"] = None
 
@@ -126,7 +135,7 @@ def convertir_coordonnees(item):
 
 
 # ============================================================
-# 7. EXPORT DES DONNÉES
+# 7. EXPORT JSON
 # ============================================================
 
 def main():
@@ -138,27 +147,33 @@ def main():
 
     for row in rows:
 
-        item = {
-            "id": get_value(row.get(colonnes["id"])),
-            "Nom": get_value(row.get(colonnes["nom"])),
-            "Coord. Est LV95 [m]": get_value(row.get(colonnes["coordX"])),
-            "Coord. Nord LV95 [m]": get_value(row.get(colonnes["coordY"])),
-        }
+        item = {}
 
-        # Export des autres champs configurés
+        # Champs ordinaires
         for cle, champ_baserow in colonnes.items():
 
-            if cle in ("id", "nom", "coordX", "coordY"):
+            if cle in ("coordX", "coordY"):
                 continue
 
             item[champ_baserow] = get_value(row.get(champ_baserow))
 
+        # Coordonnées renommées dans le JSON
+        item[colonnes["coordX"]] = get_value(
+            row.get(colonnes["coordXSource"])
+        )
+
+        item[colonnes["coordY"]] = get_value(
+            row.get(colonnes["coordYSource"])
+        )
+
+        # Conversion des coordonnées
         item = convertir_coordonnees(item)
 
         item["date_actualisation"] = date_actualisation
 
         stations.append(item)
 
+    # Création du fichier
     sortie = RACINE / config["fichierSortie"]
     sortie.parent.mkdir(parents=True, exist_ok=True)
 
