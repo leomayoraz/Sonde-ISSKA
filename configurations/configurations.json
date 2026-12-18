@@ -1,1 +1,77 @@
+{
+  "sonde": {
+    "nom": "Stations de mesure ISSKA",
+    "etatParDefaut": "Actif",
+    "tableBaserow": 653111,
+    "fichierDonnees": "../data/stations.json",
+    "fichierSortie": "data/stations.json",
+    "centreInitial": [46.8, 8.2],
+    "zoomInitial": 8,
 
+    "colonnes": {
+      "id": "id",
+      "nom": "Nom",
+      "coordX": "Coord. Est LV95 [m]",
+      "coordY": "Coord. Nord LV95 [m]",
+      "site": "Site",
+      "image": "Image",
+      "projets": "Projets",
+      "dataloggers": "Dataloggers",
+      "altitude": "Altitude",
+      "description": "Description",
+      "dateMiseEnPlace": "Date mise en place station",
+      "active": "Active",
+      "profondeur": "Profondeur [m]",
+      "deploiement": "Déploiement",
+      "numeroDataloggers": "n° dataloggers",
+      "dataloggersPourStation": "Dataloggers pour station",
+      "data": "Data"
+    },
+
+    "typesObjets": [],
+
+    "symbolesType": {},
+
+    "reglesTypes": [],
+
+    "etatsLieux": [
+      "Actif",
+      "Inactif"
+    ],
+
+    "reglesEtats": [
+      {
+        "contient": "actif",
+        "resultat": "Actif"
+      },
+      {
+        "contient": "inactif",
+        "resultat": "Inactif"
+      }
+    ],
+
+    "couleursEtat": {
+      "Actif": "#279653",
+      "Inactif": "#808080"
+    },
+
+    "champsPopup": [
+      {"cle": "nom", "libelle": "Nom"},
+      {"cle": "site", "libelle": "Site"},
+      {"cle": "coordX", "libelle": "Coord. Est LV95 [m]"},
+      {"cle": "coordY", "libelle": "Coord. Nord LV95 [m]"},
+      {"cle": "altitude", "libelle": "Altitude"},
+      {"cle": "description", "libelle": "Description"},
+      {"cle": "dateMiseEnPlace", "libelle": "Date mise en place station"},
+      {"cle": "active", "libelle": "État"},
+      {"cle": "profondeur", "libelle": "Profondeur [m]"},
+      {"cle": "deploiement", "libelle": "Déploiement"},
+      {"cle": "numeroDataloggers", "libelle": "N° dataloggers"},
+      {"cle": "dataloggers", "libelle": "Dataloggers"},
+      {"cle": "dataloggersPourStation", "libelle": "Dataloggers pour station"},
+      {"cle": "projets", "libelle": "Projets"},
+      {"cle": "data", "libelle": "Data"},
+      {"cle": "image", "libelle": "Image"}
+    ]
+  }
+}
