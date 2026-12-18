@@ -110,13 +110,13 @@ def convertir_coordonnees(item):
     try:
 
         x = float(
-            str(item[colonnes["coordX"]])
+            str(item[colonnes["coordXSource"]])
             .strip()
             .replace(",", ".")
         )
 
         y = float(
-            str(item[colonnes["coordY"]])
+            str(item[colonnes["coordYSource"]])
             .strip()
             .replace(",", ".")
         )
