@@ -91,9 +91,9 @@
       "12/05/2026 07:20",
       "03/07/2026 06:59"
     ],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": 7.0081855051678295,
+    "latitude": 47.46768574444704,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 2,
@@ -126,9 +126,9 @@
     "Data": [
       "12/05/2026 08:46"
     ],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": 6.339382347677678,
+    "latitude": 46.693209178752376,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 34,
@@ -156,9 +156,9 @@
     "Data": [
       "15/12/2026 14:01"
     ],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": 6.258536004468611,
+    "latitude": 46.49518578279885,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 36,
@@ -192,9 +192,9 @@
     "Data": [
       "12/05/2026 08:44"
     ],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": 6.338189686545574,
+    "latitude": 46.69014788387129,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 331,
@@ -225,9 +225,9 @@
       "TPC_231006"
     ],
     "Data": [],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": 7.009322113426945,
+    "latitude": 47.47802421499674,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 332,
@@ -251,9 +251,9 @@
     "n° dataloggers": "0",
     "Dataloggers pour station": [],
     "Data": [],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": 7.012440201073506,
+    "latitude": 47.47961873481666,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 399,
@@ -381,9 +381,9 @@
     "Data": [
       "18/05/2026 13:23"
     ],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": 7.016291497504643,
+    "latitude": 47.48579383975,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 463,
@@ -504,9 +504,9 @@
     "Data": [
       "16/09/2026 12:26"
     ],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": 6.8108073611246525,
+    "latitude": 46.96037564585281,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 464,
@@ -530,9 +530,9 @@
     "n° dataloggers": "0",
     "Dataloggers pour station": [],
     "Data": [],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": 6.658433665902567,
+    "latitude": 46.99930597696965,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 465,
@@ -629,9 +629,9 @@
       "07/12/2026 14:29",
       "15/12/2026 14:01"
     ],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": 7.454014131685703,
+    "latitude": 46.26458144177624,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 562,
@@ -729,9 +729,9 @@
       "15/12/2026 14:01",
       "16/12/2026 11:46"
     ],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": 7.453767844476595,
+    "latitude": 46.265148196402194,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 628,
@@ -760,9 +760,9 @@
     "Data": [
       "15/12/2026 14:01"
     ],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": 7.453871662143402,
+    "latitude": 46.265355082349465,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 727,
@@ -797,9 +797,9 @@
       "11/06/2026 09:28",
       "16/09/2026 13:39"
     ],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": 7.010970562264591,
+    "latitude": 47.46773207928118,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 760,
@@ -830,9 +830,9 @@
       "27/11/2026 07:58",
       "17/12/2026 08:15"
     ],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": 6.741230355780349,
+    "latitude": 47.05481132593206,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 761,
@@ -896,9 +896,9 @@
       "17/12/2026 08:16",
       "17/12/2026 08:44"
     ],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": 6.750241671469873,
+    "latitude": 47.05722260755123,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 762,
@@ -959,9 +959,9 @@
     "Data": [
       "17/12/2026 08:16"
     ],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": 6.748060439985185,
+    "latitude": 47.056930624848256,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 763,
@@ -1020,9 +1020,9 @@
       "17/12/2026 08:16",
       "17/12/2026 08:16"
     ],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": 6.745899499795593,
+    "latitude": 47.05710648091072,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 764,
@@ -1081,9 +1081,9 @@
       "17/12/2026 08:16",
       "17/12/2026 08:16"
     ],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": 6.754292719811125,
+    "latitude": 47.06054816321513,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 765,
@@ -1171,9 +1171,9 @@
       "17/12/2026 08:15",
       "17/12/2026 08:15"
     ],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": 6.746982238926149,
+    "latitude": 47.0568431625422,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 766,
@@ -1232,9 +1232,9 @@
       "09/12/2026 16:00",
       "09/12/2026 16:01"
     ],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": 6.741230355780349,
+    "latitude": 47.05481132593206,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 767,
@@ -1322,9 +1322,9 @@
       "09/12/2026 16:00",
       "15/12/2026 14:50"
     ],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": 6.747498443323274,
+    "latitude": 47.05662139434142,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 793,
@@ -1361,9 +1361,9 @@
       "10642416"
     ],
     "Data": [],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": -19.91799616385958,
+    "latitude": 32.12448649090249,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 794,
@@ -1396,9 +1396,9 @@
       "TPC_250409"
     ],
     "Data": [],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": -19.91799616385958,
+    "latitude": 32.12448649090249,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 859,
@@ -1462,9 +1462,9 @@
       "TRMC 176484"
     ],
     "Data": [],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": 6.901528156897464,
+    "latitude": 46.98551207487908,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 860,
@@ -1495,9 +1495,9 @@
       "9846346"
     ],
     "Data": [],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": 7.081400317812165,
+    "latitude": 47.15299294274873,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 892,
@@ -1547,9 +1547,9 @@
       "29/10/2026 08:31",
       "30/10/2026 02:14"
     ],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": 7.002092236651881,
+    "latitude": 47.463471579444395,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 893,
@@ -1607,9 +1607,9 @@
       "15/12/2026 14:50",
       "16/12/2026 11:50"
     ],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": 7.00224687362214,
+    "latitude": 47.464020807320686,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 927,
@@ -1652,9 +1652,9 @@
     "Data": [
       "04/05/2026 12:57"
     ],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": 6.584481230744457,
+    "latitude": 46.93855196058695,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 928,
@@ -1685,9 +1685,9 @@
     "n° dataloggers": "0",
     "Dataloggers pour station": [],
     "Data": [],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": 6.584021457920178,
+    "latitude": 46.93855752072997,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 958,
@@ -1725,9 +1725,9 @@
     "Data": [
       "18/05/2026 13:23"
     ],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": 6.846329568920123,
+    "latitude": 47.11299920319191,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 959,
@@ -1771,9 +1771,9 @@
     "Data": [
       "06/05/2026 12:13"
     ],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": 6.846357415266419,
+    "latitude": 47.1128644199796,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 960,
@@ -1815,9 +1815,9 @@
     "Data": [
       "18/05/2026 13:23"
     ],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": 6.846462420134782,
+    "latitude": 47.112900942884586,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 961,
@@ -1852,9 +1852,9 @@
     "Data": [
       "18/05/2026 13:23"
     ],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": 6.846765953724307,
+    "latitude": 47.11285753442915,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 962,
@@ -1913,9 +1913,9 @@
       "U-17646"
     ],
     "Data": [],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": 6.846342744399025,
+    "latitude": 47.11299927125234,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 991,
@@ -1939,9 +1939,9 @@
     "n° dataloggers": "0",
     "Dataloggers pour station": [],
     "Data": [],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": 7.0106496241497895,
+    "latitude": 47.468054677603696,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 992,
@@ -2032,9 +2032,9 @@
       "TPC_261208"
     ],
     "Data": [],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": 7.010366269628575,
+    "latitude": 47.470293162592014,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 993,
@@ -2079,9 +2079,9 @@
     "Data": [
       "18/09/2026 10:46"
     ],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": 7.0154165343977155,
+    "latitude": 47.48403679004984,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 994,
@@ -2204,9 +2204,9 @@
       "30/10/2026 11:59",
       "30/10/2026 13:32"
     ],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": 7.01040361743321,
+    "latitude": 47.468953177142126,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 996,
@@ -2230,9 +2230,9 @@
     "n° dataloggers": "0",
     "Dataloggers pour station": [],
     "Data": [],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": 7.010367020991271,
+    "latitude": 47.4685572998328,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 997,
@@ -2295,9 +2295,9 @@
       "16/09/2026 12:42",
       "17/09/2026 02:10"
     ],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": 7.013572552511353,
+    "latitude": 47.487312848275664,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 998,
@@ -2324,9 +2324,9 @@
     "n° dataloggers": "0",
     "Dataloggers pour station": [],
     "Data": [],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": 7.016256063561436,
+    "latitude": 47.4852450717954,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 1057,
@@ -2355,9 +2355,9 @@
     "n° dataloggers": "0",
     "Dataloggers pour station": [],
     "Data": [],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": 7.369019696403011,
+    "latitude": 47.39415077118031,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 1059,
@@ -2385,9 +2385,9 @@
     "n° dataloggers": "0",
     "Dataloggers pour station": [],
     "Data": [],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": 7.280055166153061,
+    "latitude": 47.39242516925744,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 1090,
@@ -2415,9 +2415,9 @@
     "Data": [
       "11/05/2026 07:31"
     ],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": 6.498143261002007,
+    "latitude": 46.92631475438572,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 1123,
@@ -2445,9 +2445,9 @@
       "TPC_250521"
     ],
     "Data": [],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": -19.91799616385958,
+    "latitude": 32.12448649090249,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 1156,
@@ -2475,9 +2475,9 @@
     "Data": [
       "18/05/2026 13:23"
     ],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": 6.8455640934648505,
+    "latitude": 47.113112183174884,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 1190,
@@ -2570,9 +2570,9 @@
       "07/12/2026 14:03",
       "07/12/2026 14:03"
     ],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": 6.906677417083508,
+    "latitude": 46.98851359287658,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 1222,
@@ -2600,9 +2600,9 @@
     "Data": [
       "12/05/2026 13:07"
     ],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": 6.341999319753239,
+    "latitude": 46.69310846900387,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 1255,
@@ -2630,9 +2630,9 @@
     "Data": [
       "12/05/2026 13:10"
     ],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": 6.346101949848107,
+    "latitude": 46.695181094140025,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 1258,
@@ -2660,9 +2660,9 @@
     "Data": [
       "12/05/2026 13:12"
     ],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": 6.343571995184648,
+    "latitude": 46.69421216834688,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 1260,
@@ -2690,9 +2690,9 @@
     "Data": [
       "12/05/2026 13:02"
     ],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": 6.346231088119,
+    "latitude": 46.69461556251992,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 1288,
@@ -2722,9 +2722,9 @@
       "21629098"
     ],
     "Data": [],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": 6.472353555488417,
+    "latitude": 46.93800124333527,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 1289,
@@ -2754,9 +2754,9 @@
       "21722235"
     ],
     "Data": [],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": 6.473006104054808,
+    "latitude": 46.938231652402145,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 1290,
@@ -2786,9 +2786,9 @@
       "21629097"
     ],
     "Data": [],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": 6.473906741435088,
+    "latitude": 46.939273779415274,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 1321,
@@ -2824,9 +2824,9 @@
     "Data": [
       "02/06/2026 03:09"
     ],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": 6.519457545282994,
+    "latitude": 46.873268561209144,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 1354,
@@ -2885,9 +2885,9 @@
       "21434738"
     ],
     "Data": [],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": 6.987691193631592,
+    "latitude": 46.43784626576972,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 1355,
@@ -2946,9 +2946,9 @@
       "21722236"
     ],
     "Data": [],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": 6.987534530238858,
+    "latitude": 46.43790861177677,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 1356,
@@ -2978,9 +2978,9 @@
       "21721991"
     ],
     "Data": [],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": 6.340633856649427,
+    "latitude": 46.69980659943379,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 1358,
@@ -3015,9 +3015,9 @@
     "Data": [
       "15/09/2026 02:10"
     ],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": 6.742737969779403,
+    "latitude": 47.05831068728418,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 1359,
@@ -3160,9 +3160,9 @@
       "TPC_260116_1"
     ],
     "Data": [],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": 6.6599920238672805,
+    "latitude": 46.88303908378229,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 1361,
@@ -3245,9 +3245,9 @@
     "n° dataloggers": "0",
     "Dataloggers pour station": [],
     "Data": [],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": 6.8356529944060185,
+    "latitude": 47.099324882039056,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 1396,
@@ -3281,9 +3281,9 @@
     "Data": [
       "06/11/2026 02:13"
     ],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": 7.674199340154932,
+    "latitude": 47.304979684522515,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 1397,
@@ -3400,9 +3400,9 @@
     "Data": [
       "11/11/2026 13:34"
     ],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": 7.688186181804754,
+    "latitude": 47.307073065161504,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 1398,
@@ -3519,9 +3519,9 @@
     "Data": [
       "11/11/2026 13:34"
     ],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": 7.6992435387680445,
+    "latitude": 47.299376381157,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 1400,
@@ -3554,9 +3554,9 @@
     "Data": [
       "10/11/2026 12:51"
     ],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": 7.636989041847132,
+    "latitude": 47.526503827453524,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 1401,
@@ -3582,9 +3582,9 @@
     "n° dataloggers": "0",
     "Dataloggers pour station": [],
     "Data": [],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": 7.633297554385165,
+    "latitude": 47.53012558594628,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 1402,
@@ -3606,9 +3606,9 @@
     "n° dataloggers": "0",
     "Dataloggers pour station": [],
     "Data": [],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": 7.00626529561936,
+    "latitude": 47.46730980428643,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 1403,
@@ -3630,9 +3630,9 @@
     "n° dataloggers": "0",
     "Dataloggers pour station": [],
     "Data": [],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": 7.002657825430509,
+    "latitude": 47.46565929476605,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 1404,
@@ -3654,9 +3654,9 @@
     "n° dataloggers": "0",
     "Dataloggers pour station": [],
     "Data": [],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": 7.005284828325359,
+    "latitude": 47.467180207561185,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 1405,
@@ -3678,9 +3678,9 @@
     "n° dataloggers": "0",
     "Dataloggers pour station": [],
     "Data": [],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": 7.010434745836841,
+    "latitude": 47.47166951672148,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 1406,
@@ -3702,9 +3702,9 @@
     "n° dataloggers": "0",
     "Dataloggers pour station": [],
     "Data": [],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": 7.014245209399356,
+    "latitude": 47.492792704855866,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 1407,
@@ -3726,9 +3726,9 @@
     "n° dataloggers": "0",
     "Dataloggers pour station": [],
     "Data": [],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": 7.002064897495534,
+    "latitude": 47.46357041157478,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 1408,
@@ -3750,9 +3750,9 @@
     "n° dataloggers": "0",
     "Dataloggers pour station": [],
     "Data": [],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": 7.002311189510434,
+    "latitude": 47.46426389246129,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 1409,
@@ -3774,9 +3774,9 @@
     "n° dataloggers": "0",
     "Dataloggers pour station": [],
     "Data": [],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": 7.002268536211223,
+    "latitude": 47.46622445355122,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 1410,
@@ -3798,9 +3798,9 @@
     "n° dataloggers": "0",
     "Dataloggers pour station": [],
     "Data": [],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": 7.015915040566457,
+    "latitude": 47.484749149112375,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 1411,
@@ -3822,9 +3822,9 @@
     "n° dataloggers": "0",
     "Dataloggers pour station": [],
     "Data": [],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": 7.015824604160904,
+    "latitude": 47.48444301930472,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 1412,
@@ -3846,9 +3846,9 @@
     "n° dataloggers": "0",
     "Dataloggers pour station": [],
     "Data": [],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": 7.015060391537099,
+    "latitude": 47.48377465511604,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 1413,
@@ -3870,9 +3870,9 @@
     "n° dataloggers": "0",
     "Dataloggers pour station": [],
     "Data": [],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": 7.014689402739183,
+    "latitude": 47.48371033419356,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 1414,
@@ -3894,9 +3894,9 @@
     "n° dataloggers": "0",
     "Dataloggers pour station": [],
     "Data": [],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": 7.014052991947283,
+    "latitude": 47.48365402985537,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 1415,
@@ -3918,9 +3918,9 @@
     "n° dataloggers": "0",
     "Dataloggers pour station": [],
     "Data": [],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": 7.014832932573917,
+    "latitude": 47.48235275559821,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 1416,
@@ -3942,9 +3942,9 @@
     "n° dataloggers": "0",
     "Dataloggers pour station": [],
     "Data": [],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": 7.012759995869793,
+    "latitude": 47.48274985722739,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 1417,
@@ -3966,9 +3966,9 @@
     "n° dataloggers": "0",
     "Dataloggers pour station": [],
     "Data": [],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": 7.01276079041804,
+    "latitude": 47.482650925273376,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 1418,
@@ -3990,9 +3990,9 @@
     "n° dataloggers": "0",
     "Dataloggers pour station": [],
     "Data": [],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": 7.012844799439688,
+    "latitude": 47.482102596320566,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   },
   {
     "id": 1419,
@@ -4014,8 +4014,8 @@
     "n° dataloggers": "0",
     "Dataloggers pour station": [],
     "Data": [],
-    "longitude": null,
-    "latitude": null,
-    "date_actualisation": "2026-12-18T13:58:35.899978+00:00"
+    "longitude": 7.012782075010867,
+    "latitude": 47.48165266069793,
+    "date_actualisation": "2026-12-18T14:06:14.269904+00:00"
   }
 ]
