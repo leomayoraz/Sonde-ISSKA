@@ -1,0 +1,813 @@
+/* ============================================================
+   1. BASE ET STRUCTURE GÉNÉRALE
+   ============================================================ */
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+main {
+    width: 100%;
+    height: 100%;
+}
+
+
+/* ============================================================
+   2. CARTE LEAFLET
+   ============================================================ */
+
+#map {
+    width: 100%;
+    height: 100%;
+    background-color: #e8edf0;
+}
+
+/* Attribution cartographique */
+
+.leaflet-control-attribution {
+    font-size: 10px;
+}
+
+
+/* ============================================================
+   3. CONTRÔLES LEAFLET
+   ============================================================ */
+
+/* Contrôles situés en bas à droite */
+
+.leaflet-bottom.leaflet-right .leaflet-control {
+    margin-bottom: 6px;
+}
+
+/* Affiner les signes + et - du zoom */
+
+.leaflet-control-zoom-in,
+.leaflet-control-zoom-out {
+    font-weight: 300 !important;
+}
+
+/* Bouton retour à la vue initiale */
+
+.patrimoine-bouton-accueil {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 32px;
+    height: 32px;
+
+    background: white;
+    color: #263746;
+
+    border: 1px solid #bbb;
+    border-radius: 5px;
+
+    box-shadow: 0 1px 5px rgba(0, 0, 0, 0.35);
+
+    cursor: pointer;
+}
+
+.patrimoine-bouton-accueil:hover {
+    background: #f0f0f0;
+    color: #263746;
+}
+
+
+/* ============================================================
+   4. SYMBOLES DU PATRIMOINE
+   ============================================================ */
+
+.patrimoine-marqueur {
+    background: transparent;
+    border: none;
+}
+
+.patrimoine-symbole {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 28px;
+    height: 28px;
+
+    font-family: "DejaVu Sans", Arial, sans-serif;
+    font-size: 23px;
+    font-weight: bold;
+    line-height: 1;
+}
+
+
+/* ============================================================
+   5. ÉTIQUETTES DES SITES
+   ============================================================ */
+
+.patrimoine-etiquette {
+    padding: 0;
+    margin: 0;
+
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+
+    color: #222;
+    font-size: 12px;
+    font-weight: 600;
+    text-align: center;
+    white-space: nowrap;
+
+    text-shadow:
+        -0.3px -0.3px 0.3px white,
+         0.3px -0.3px 0.3px white,
+        -0.3px  0.3px 0.3px white,
+         0.3px  0.3px 0.3px white;
+}
+
+
+/* ============================================================
+   6. MENU DES COUCHES ET FILTRES
+   ============================================================ */
+
+/* Conteneur du menu */
+
+.patrimoine-menu {
+    background: transparent;
+    border: none;
+    box-shadow: none;
+}
+
+/* Bouton d'ouverture du menu */
+
+.patrimoine-menu-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 42px;
+    height: 42px;
+
+    background: white;
+    color: #263746;
+
+    border: 1px solid #bbb;
+    border-radius: 5px;
+
+    box-shadow: 0 1px 5px rgba(0, 0, 0, 0.35);
+
+    cursor: pointer;
+}
+
+.patrimoine-menu-toggle:hover {
+    background: #f0f0f0;
+    color: #263746;
+}
+
+/* Panneau du menu */
+
+.patrimoine-menu-panneau {
+    width: 265px;
+    margin-top: 8px;
+}
+
+
+/* ============================================================
+   7. PANNEAU DES FILTRES
+   ============================================================ */
+
+.patrimoine-filtres {
+    width: 265px;
+    max-height: 75vh;
+
+    background: white;
+    color: #333;
+
+    border: 1px solid #bbb;
+    border-radius: 5px;
+
+    box-shadow: 0 1px 5px rgba(0, 0, 0, 0.35);
+
+    overflow: hidden;
+
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+}
+
+/* En-tête */
+
+.patrimoine-filtres-entete {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 10px 12px;
+
+    background: #f1f1f1;
+    border-bottom: 1px solid #ddd;
+
+    font-size: 14px;
+}
+
+/* Bouton ouvrir / fermer */
+
+.patrimoine-toggle {
+    width: 25px;
+    height: 25px;
+
+    background: white;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+
+    font-size: 18px;
+    line-height: 20px;
+
+    cursor: pointer;
+}
+
+.patrimoine-toggle:hover {
+    background: #e5e5e5;
+}
+
+/* Contenu */
+
+.patrimoine-filtres-contenu {
+    padding: 9px 12px;
+
+    max-height: calc(75vh - 45px);
+    overflow-y: auto;
+}
+
+
+/* ============================================================
+   8. SECTIONS ET ACTIONS DES FILTRES
+   ============================================================ */
+
+/* Sections */
+
+.patrimoine-section {
+    margin-bottom: 13px;
+}
+
+.patrimoine-section > strong {
+    display: block;
+
+    padding-bottom: 5px;
+    margin-bottom: 5px;
+
+    border-bottom: 1px solid #e5e5e5;
+
+    font-size: 13px;
+}
+
+/* Boutons Tout / Aucun */
+
+.patrimoine-actions {
+    display: flex;
+    gap: 6px;
+    margin-bottom: 6px;
+}
+
+.patrimoine-actions button {
+    padding: 3px 8px;
+
+    background: #f2f2f2;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+
+    font-size: 11px;
+    cursor: pointer;
+}
+
+.patrimoine-actions button:hover {
+    background: #e2e2e2;
+}
+
+
+/* ============================================================
+   9. LISTES ET LÉGENDES DES FILTRES
+   ============================================================ */
+
+/* Liste des cases à cocher */
+
+.patrimoine-options {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.patrimoine-checkbox {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+
+    cursor: pointer;
+    line-height: 18px;
+}
+
+.patrimoine-checkbox input {
+    flex: 0 0 auto;
+    margin: 0;
+    cursor: pointer;
+}
+
+/* Symboles des types d'objets */
+
+.patrimoine-checkbox .patrimoine-legende-symbole {
+    display: inline-block;
+
+    width: 15px;
+    height: 15px;
+
+    flex: 0 0 15px;
+}
+
+/* Pastilles des états */
+
+.patrimoine-pastille {
+    display: inline-block;
+
+    width: 11px;
+    height: 11px;
+
+    flex: 0 0 11px;
+
+    border-radius: 50%;
+    border: 1px solid rgba(0, 0, 0, 0.25);
+}
+
+/* Légende */
+
+.patrimoine-legende {
+    padding-top: 5px;
+}
+
+.patrimoine-legende-liste {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.patrimoine-legende-ligne {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+
+    min-height: 18px;
+}
+
+.patrimoine-legende-couleur {
+    display: inline-block;
+
+    width: 14px;
+    height: 14px;
+
+    flex: 0 0 14px;
+
+    border-radius: 50%;
+    border: 1px solid rgba(0, 0, 0, 0.25);
+}
+
+.patrimoine-legende-symbole {
+    display: inline-block;
+
+    width: 15px;
+    height: 15px;
+
+    flex-shrink: 0;
+}
+
+
+/* ============================================================
+   10. POPUPS DES FICHES
+   ============================================================ */
+
+/* Conteneur */
+
+.patrimoine-popup {
+    min-width: 240px;
+    max-width: 340px;
+}
+
+/* Titre */
+
+.patrimoine-popup h3 {
+    margin: 0;
+    padding: 0 0 10px;
+
+    font-size: 15px;
+    font-weight: bold;
+    line-height: 1.4;
+}
+
+/* Séparateurs */
+
+.patrimoine-popup-separateur {
+    border: 0;
+    border-top: 1px solid #ccc;
+    margin: 8px 0;
+}
+
+
+/* ============================================================
+   11. COMMANDES DES POPUPS
+   ============================================================ */
+
+/* Barre des commandes */
+
+.patrimoine-popup-actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+/* Bouton Zoom */
+
+.patrimoine-popup-zoom {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 7px;
+
+    padding: 5px 0;
+
+    background: transparent;
+    border: none;
+
+    color: #777;
+    font-size: 12px;
+    font-weight: 600;
+    text-align: left;
+
+    cursor: pointer;
+}
+
+.patrimoine-popup-zoom:hover {
+    color: #333;
+    text-decoration: underline;
+}
+
+/* Icône loupe */
+
+.patrimoine-popup-zoom-icone {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 17px;
+    height: 17px;
+}
+
+/* Groupe des boutons à droite */
+
+.patrimoine-popup-actions-gauche {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* Boutons Ancrer et Replier */
+
+.patrimoine-popup-toggle,
+.patrimoine-popup-ancrer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 25px;
+    height: 25px;
+    padding: 0;
+
+    background: transparent;
+    border: none;
+    box-shadow: none;
+
+    color: #777;
+
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.patrimoine-popup-toggle:hover,
+.patrimoine-popup-ancrer:hover {
+    color: #222;
+}
+
+/* Bouton Fermer */
+
+.patrimoine-popup-fermer {
+    display: none;
+    align-items: center;
+    justify-content: center;
+
+    width: 25px;
+    height: 25px;
+    padding: 0;
+
+    background: transparent;
+    border: none;
+
+    color: #777;
+
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.patrimoine-popup-fermer:hover {
+    color: #222;
+}
+
+
+/* ============================================================
+   12. TABLEAU DES INFORMATIONS
+   ============================================================ */
+
+/* Zone du tableau */
+
+.patrimoine-popup-table-wrap {
+    max-height: 180px;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+.patrimoine-popup-table-wrap.patrimoine-popup-replie {
+    display: none;
+}
+
+/* Tableau */
+
+.patrimoine-popup-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 12px;
+}
+
+.patrimoine-popup-table td {
+    padding: 6px 8px;
+    vertical-align: top;
+    line-height: 1.4;
+}
+
+/* Alternance des lignes */
+
+.patrimoine-popup-table .patrimoine-popup-pair {
+    background: #f0f0f0;
+}
+
+.patrimoine-popup-table .patrimoine-popup-impair {
+    background: #fff;
+}
+
+/* Séparation des colonnes */
+
+.patrimoine-popup-table td + td {
+    border-left: 1px solid #ccc;
+}
+
+/* Colonne des intitulés */
+
+.patrimoine-popup-table td:first-child {
+    width: 43%;
+    font-weight: 600;
+}
+
+/* Liens */
+
+.patrimoine-popup a {
+    color: #1769aa;
+    text-decoration: underline;
+}
+
+
+/* ============================================================
+   13. FICHE ANCRÉE
+   ============================================================ */
+
+.patrimoine-popup-ancree {
+    position: fixed !important;
+
+    top: 90px !important;
+    right: 15px !important;
+    left: auto !important;
+    bottom: auto !important;
+
+    z-index: 2000;
+
+    display: flex;
+    flex-direction: column;
+
+    width: 340px;
+    max-width: calc(100vw - 30px);
+
+    height: 60vh;
+    max-height: 60vh;
+
+    padding: 12px;
+
+    background: white;
+    border: 1px solid #bbb;
+    border-radius: 5px;
+}
+
+/* Tableau dans la fiche ancrée */
+
+.patrimoine-popup-ancree .patrimoine-popup-table-wrap {
+    flex: 1;
+    min-height: 0;
+    max-height: none;
+
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+/* Afficher la croix en mode ancré */
+
+.patrimoine-popup-ancree .patrimoine-popup-fermer {
+    display: flex;
+}
+
+
+/* ============================================================
+   14. BOUTON DE GÉOLOCALISATION
+   ============================================================ */
+
+/* Apparence inactive */
+
+.patrimoine-localisation img {
+    opacity: 0.65;
+    transition: opacity 0.2s ease, filter 0.2s ease;
+}
+
+/* Apparence active */
+
+.patrimoine-localisation.suivi-actif {
+    background-color: #E3F2FD;
+    border: 2px solid #1976D2;
+}
+
+.patrimoine-localisation.suivi-actif img {
+    opacity: 1;
+    filter: invert(30%) sepia(90%) saturate(1500%)
+            hue-rotate(190deg) brightness(90%);
+}
+
+
+/* ============================================================
+   15. BOUTON PLEIN ÉCRAN
+   ============================================================ */
+
+.patrimoine-plein-ecran img {
+    opacity: 0.65;
+    transition: opacity 0.2s ease, filter 0.2s ease;
+}
+
+/* Plein écran actif */
+
+.patrimoine-plein-ecran.plein-ecran-actif {
+    background-color: #E3F2FD;
+    border: 2px solid #1976D2;
+}
+
+.patrimoine-plein-ecran.plein-ecran-actif img {
+    opacity: 1;
+    filter: invert(30%) sepia(90%) saturate(1500%)
+            hue-rotate(190deg) brightness(90%);
+}
+
+
+/* ============================================================
+   16. ADAPTATION MOBILE : LÉGENDE ET FICHES
+   ============================================================ */
+
+@media screen and (max-width: 640px) {
+
+    /* --------------------------------------------------------
+       LÉGENDE ET FILTRES
+       -------------------------------------------------------- */
+
+    .patrimoine-menu-panneau {
+        width: 210px;
+    }
+
+    .patrimoine-filtres {
+        width: 210px;
+        max-height: 60vh;
+        font-size: 10px;
+    }
+
+    .patrimoine-filtres-entete {
+        padding: 6px 8px;
+        font-size: 11px;
+    }
+
+    .patrimoine-filtres-contenu {
+        padding: 6px 8px;
+        max-height: calc(60vh - 34px);
+    }
+
+    .patrimoine-section {
+        margin-bottom: 7px;
+    }
+
+    .patrimoine-section > strong {
+        font-size: 10px;
+        padding-bottom: 2px;
+        margin-bottom: 3px;
+    }
+
+    .patrimoine-checkbox {
+        gap: 4px;
+        line-height: 14px;
+        font-size: 10px;
+    }
+
+    .patrimoine-options,
+    .patrimoine-legende-liste {
+        gap: 2px;
+    }
+
+    .patrimoine-legende-ligne {
+        gap: 5px;
+        min-height: 13px;
+        font-size: 10px;
+    }
+
+    .patrimoine-legende-couleur {
+        width: 11px;
+        height: 11px;
+        flex-basis: 11px;
+    }
+
+    .patrimoine-legende-symbole {
+        width: 12px;
+        height: 12px;
+    }
+
+    /* --------------------------------------------------------
+       FICHES (POPUPS)
+       -------------------------------------------------------- */
+
+    .patrimoine-popup {
+        min-width: 0;
+        max-width: 220px;
+        font-size: 10px;
+    }
+
+    .patrimoine-popup h3 {
+        font-size: 12px;
+        padding-bottom: 6px;
+    }
+
+    .patrimoine-popup-table {
+        font-size: 9.5px;
+    }
+
+    .patrimoine-popup-table td {
+        padding: 3px 4px;
+        line-height: 1.25;
+    }
+
+    .patrimoine-popup-table-wrap {
+        max-height: 130px;
+    }
+
+    .patrimoine-popup-zoom {
+        font-size: 9px;
+        gap: 4px;
+    }
+
+    .patrimoine-popup-toggle,
+    .patrimoine-popup-ancrer,
+    .patrimoine-popup-fermer {
+        width: 20px;
+        height: 20px;
+    }
+
+    /* --------------------------------------------------------
+       FICHES ANCRÉES
+       -------------------------------------------------------- */
+
+    .patrimoine-popup-ancree {
+        top: 60px !important;
+        right: 6px !important;
+        width: 260px;
+        max-width: calc(100vw - 12px);
+        height: 52vh;
+        max-height: 52vh;
+        padding: 7px;
+    }
+
+    .patrimoine-popup-ancree .patrimoine-popup h3 {
+        font-size: 12px;
+    }
+
+    .patrimoine-popup-ancree .patrimoine-popup-table {
+        font-size: 9.5px;
+    }
+}
