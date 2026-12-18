@@ -1,0 +1,19 @@
+# Secrets et variables d'environnement
+.env
+.env.*
+!.env.example
+
+# Fichiers temporaires
+.DS_Store
+Thumbs.db
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Fichiers temporaires de développement
+.vscode/
+.idea/
