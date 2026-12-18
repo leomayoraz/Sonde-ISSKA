@@ -11,8 +11,10 @@
     "colonnes": {
       "id": "id",
       "nom": "Nom",
-      "coordX": "Est",
-      "coordY": "Nord",
+      "coordX": "Coord. Est LV95 [m]",
+      "coordY": "Coord. Nord LV95 [m]",
+      "coordXSource": "Est",
+      "coordYSource": "Nord",
       "site": "Site",
       "image": "Image",
       "projets": "Projets",
