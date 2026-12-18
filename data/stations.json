@@ -1,1 +1,4189 @@
-
+[
+  {
+    "id": 1,
+    "Nom": "MIL_SHUNT",
+    "Est": "2567548",
+    "Nord": "1257524",
+    "Site": [
+      "Grotte de Milandre"
+    ],
+    "Image": [
+      {
+        "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/nQrphXU5nnzTDqzR5hWqCLAFgjp9zj0T_cd8f4b64e3eb95a207538a8b1c81786a259f8ae900534c9e95d896fb64dfea6b.jpg",
+        "thumbnails": {
+          "tiny": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/tiny/nQrphXU5nnzTDqzR5hWqCLAFgjp9zj0T_cd8f4b64e3eb95a207538a8b1c81786a259f8ae900534c9e95d896fb64dfea6b.jpg",
+            "width": null,
+            "height": 21
+          },
+          "small": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/small/nQrphXU5nnzTDqzR5hWqCLAFgjp9zj0T_cd8f4b64e3eb95a207538a8b1c81786a259f8ae900534c9e95d896fb64dfea6b.jpg",
+            "width": 48,
+            "height": 48
+          },
+          "card_cover": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/card_cover/nQrphXU5nnzTDqzR5hWqCLAFgjp9zj0T_cd8f4b64e3eb95a207538a8b1c81786a259f8ae900534c9e95d896fb64dfea6b.jpg",
+            "width": 300,
+            "height": 160
+          }
+        },
+        "visible_name": "IMG_20260121_105727.jpg",
+        "name": "nQrphXU5nnzTDqzR5hWqCLAFgjp9zj0T_cd8f4b64e3eb95a207538a8b1c81786a259f8ae900534c9e95d896fb64dfea6b.jpg",
+        "size": 205228,
+        "mime_type": "image/jpeg",
+        "is_image": true,
+        "image_width": 1280,
+        "image_height": 960,
+        "uploaded_at": "2026-01-22T10:38:28.675868+00:00"
+      },
+      {
+        "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/bhhJcljDBmEMVJbqV6xemzP3GyGQfWK2_df73b6ea45cc550bbc255f986b4bae14e32c2927ad8c14e95a47e5a84cd03b0a.jpg",
+        "thumbnails": {
+          "tiny": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/tiny/bhhJcljDBmEMVJbqV6xemzP3GyGQfWK2_df73b6ea45cc550bbc255f986b4bae14e32c2927ad8c14e95a47e5a84cd03b0a.jpg",
+            "width": null,
+            "height": 21
+          },
+          "small": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/small/bhhJcljDBmEMVJbqV6xemzP3GyGQfWK2_df73b6ea45cc550bbc255f986b4bae14e32c2927ad8c14e95a47e5a84cd03b0a.jpg",
+            "width": 48,
+            "height": 48
+          },
+          "card_cover": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/card_cover/bhhJcljDBmEMVJbqV6xemzP3GyGQfWK2_df73b6ea45cc550bbc255f986b4bae14e32c2927ad8c14e95a47e5a84cd03b0a.jpg",
+            "width": 300,
+            "height": 160
+          }
+        },
+        "visible_name": "IMG_20260121_105733.jpg",
+        "name": "bhhJcljDBmEMVJbqV6xemzP3GyGQfWK2_df73b6ea45cc550bbc255f986b4bae14e32c2927ad8c14e95a47e5a84cd03b0a.jpg",
+        "size": 547150,
+        "mime_type": "image/jpeg",
+        "is_image": true,
+        "image_width": 1280,
+        "image_height": 960,
+        "uploaded_at": "2026-01-22T10:38:28.976320+00:00"
+      }
+    ],
+    "Projets": [
+      "CaveSeds",
+      "Thermokarst",
+      "Milandre Labo"
+    ],
+    "Dataloggers": [],
+    "Altitude": null,
+    "Description": "Air monitoring at the Shunt of Gallery 1980",
+    "Date mise en place station": "2025-09-10",
+    "Active": "Inactif",
+    "Profondeur [m]": "0.00",
+    "Déploiement": [
+      "702",
+      "703",
+      "704",
+      "705",
+      "706",
+      "707",
+      "796"
+    ],
+    "n° dataloggers": "0",
+    "Dataloggers pour station": [],
+    "Data": [
+      "12/05/2026 07:20",
+      "03/07/2026 06:59"
+    ],
+    "Coord. Est LV95 [m]": "2567548",
+    "Coord. Nord LV95 [m]": "1257524",
+    "longitude": 7.0081855051678295,
+    "latitude": 47.46768574444704,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 2,
+    "Nom": "VALLORBE_DESES_AM",
+    "Est": "2515919",
+    "Nord": "1171923",
+    "Site": [
+      "Grotte de Vallorbe"
+    ],
+    "Image": [],
+    "Projets": [
+      "Vallorbe"
+    ],
+    "Dataloggers": [
+      "U-16407"
+    ],
+    "Altitude": "840.0",
+    "Description": "Grotte de Vallorbe, siphon de Désespoir amont",
+    "Date mise en place station": "2025-09-10",
+    "Active": "Actif",
+    "Profondeur [m]": "-10.00",
+    "Déploiement": [
+      "1226",
+      "1228"
+    ],
+    "n° dataloggers": "1",
+    "Dataloggers pour station": [
+      "U-16407"
+    ],
+    "Data": [
+      "12/05/2026 08:46"
+    ],
+    "Coord. Est LV95 [m]": "2515919",
+    "Coord. Nord LV95 [m]": "1171923",
+    "longitude": 6.339382347677678,
+    "latitude": 46.693209178752376,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 34,
+    "Nom": "SIPHON_DES_LARMES",
+    "Est": "2509404",
+    "Nord": "1150002",
+    "Site": [
+      "Gouffre de Longirod"
+    ],
+    "Image": [],
+    "Projets": [
+      "Longirod"
+    ],
+    "Dataloggers": [],
+    "Altitude": "-30.0",
+    "Description": "monitoring niveau d'eau",
+    "Date mise en place station": "2025-09-10",
+    "Active": "Inactif",
+    "Profondeur [m]": "-30.00",
+    "Déploiement": [
+      "303"
+    ],
+    "n° dataloggers": "0",
+    "Dataloggers pour station": [],
+    "Data": [
+      "15/12/2026 14:01"
+    ],
+    "Coord. Est LV95 [m]": "2509404",
+    "Coord. Nord LV95 [m]": "1150002",
+    "longitude": 6.258536004468611,
+    "latitude": 46.49518578279885,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 36,
+    "Nom": "VALLORBE_OBST_AM",
+    "Est": "2515823",
+    "Nord": "1171584",
+    "Site": [
+      "Grotte de Vallorbe"
+    ],
+    "Image": [],
+    "Projets": [
+      "Vallorbe",
+      "Thermokarst"
+    ],
+    "Dataloggers": [
+      "U-16391"
+    ],
+    "Altitude": "843.0",
+    "Description": "Grotte de Vallorbe, siphon de l'Obstination amont",
+    "Date mise en place station": "2025-09-10",
+    "Active": "Actif",
+    "Profondeur [m]": "-50.00",
+    "Déploiement": [
+      "1225",
+      "1227"
+    ],
+    "n° dataloggers": "1",
+    "Dataloggers pour station": [
+      "U-16391"
+    ],
+    "Data": [
+      "12/05/2026 08:44"
+    ],
+    "Coord. Est LV95 [m]": "2515823",
+    "Coord. Nord LV95 [m]": "1171584",
+    "longitude": 6.338189686545574,
+    "latitude": 46.69014788387129,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 331,
+    "Nom": "MIL_AFFDROITE",
+    "Est": "2567640",
+    "Nord": "1258673",
+    "Site": [
+      "Grotte de Milandre"
+    ],
+    "Image": [],
+    "Projets": [],
+    "Dataloggers": [
+      "TPC_231006"
+    ],
+    "Altitude": "389.0",
+    "Description": "Water pressure and temperature monitoring in the Droite tributary",
+    "Date mise en place station": "2021-02-01",
+    "Active": "Actif",
+    "Profondeur [m]": "0.00",
+    "Déploiement": [
+      "664",
+      "665",
+      "666",
+      "1430"
+    ],
+    "n° dataloggers": "1",
+    "Dataloggers pour station": [
+      "TPC_231006"
+    ],
+    "Data": [],
+    "Coord. Est LV95 [m]": "2567640",
+    "Coord. Nord LV95 [m]": "1258673",
+    "longitude": 7.009322113426945,
+    "latitude": 47.47802421499674,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 332,
+    "Nom": "MIL_DESHUILEURAVAL",
+    "Est": "2567876",
+    "Nord": "1258849",
+    "Site": [
+      "Grotte de Milandre"
+    ],
+    "Image": [],
+    "Projets": [],
+    "Dataloggers": [],
+    "Altitude": "388.0",
+    "Description": "Water pressure and temperature monitoring",
+    "Date mise en place station": "2020-12-03",
+    "Active": "Inactif",
+    "Profondeur [m]": "0.00",
+    "Déploiement": [
+      "676"
+    ],
+    "n° dataloggers": "0",
+    "Dataloggers pour station": [],
+    "Data": [],
+    "Coord. Est LV95 [m]": "2567876",
+    "Coord. Nord LV95 [m]": "1258849",
+    "longitude": 7.012440201073506,
+    "latitude": 47.47961873481666,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 399,
+    "Nom": "MIL_BAME",
+    "Est": "2568170",
+    "Nord": "1259534",
+    "Site": [
+      "Grotte de Milandre"
+    ],
+    "Image": [
+      {
+        "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/2gpc29qqmKnxRt7tnSBk5lRPCdWJG1Vm_72d2924e4c2376b65ed5f321c16645f44d55f86308d2c754ceb5ee6b7b292f50.jpg",
+        "thumbnails": {
+          "tiny": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/tiny/2gpc29qqmKnxRt7tnSBk5lRPCdWJG1Vm_72d2924e4c2376b65ed5f321c16645f44d55f86308d2c754ceb5ee6b7b292f50.jpg",
+            "width": null,
+            "height": 21
+          },
+          "small": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/small/2gpc29qqmKnxRt7tnSBk5lRPCdWJG1Vm_72d2924e4c2376b65ed5f321c16645f44d55f86308d2c754ceb5ee6b7b292f50.jpg",
+            "width": 48,
+            "height": 48
+          },
+          "card_cover": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/card_cover/2gpc29qqmKnxRt7tnSBk5lRPCdWJG1Vm_72d2924e4c2376b65ed5f321c16645f44d55f86308d2c754ceb5ee6b7b292f50.jpg",
+            "width": 300,
+            "height": 160
+          }
+        },
+        "visible_name": "U-16389.jpg",
+        "name": "2gpc29qqmKnxRt7tnSBk5lRPCdWJG1Vm_72d2924e4c2376b65ed5f321c16645f44d55f86308d2c754ceb5ee6b7b292f50.jpg",
+        "size": 120086,
+        "mime_type": "image/jpeg",
+        "is_image": true,
+        "image_width": 660,
+        "image_height": 880,
+        "uploaded_at": "2025-09-24T06:51:49.126807+00:00"
+      },
+      {
+        "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/XnDHG7L7xqZIHvivCjxaP82jqJTrSNGA_8be0522ce1da3a25e0a76b026203416f4f3a489ef696a58db50eff12a504cecb.jpg",
+        "thumbnails": {
+          "tiny": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/tiny/XnDHG7L7xqZIHvivCjxaP82jqJTrSNGA_8be0522ce1da3a25e0a76b026203416f4f3a489ef696a58db50eff12a504cecb.jpg",
+            "width": null,
+            "height": 21
+          },
+          "small": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/small/XnDHG7L7xqZIHvivCjxaP82jqJTrSNGA_8be0522ce1da3a25e0a76b026203416f4f3a489ef696a58db50eff12a504cecb.jpg",
+            "width": 48,
+            "height": 48
+          },
+          "card_cover": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/card_cover/XnDHG7L7xqZIHvivCjxaP82jqJTrSNGA_8be0522ce1da3a25e0a76b026203416f4f3a489ef696a58db50eff12a504cecb.jpg",
+            "width": 300,
+            "height": 160
+          }
+        },
+        "visible_name": "IMG_20230208_104152.jpg",
+        "name": "XnDHG7L7xqZIHvivCjxaP82jqJTrSNGA_8be0522ce1da3a25e0a76b026203416f4f3a489ef696a58db50eff12a504cecb.jpg",
+        "size": 7006091,
+        "mime_type": "image/jpeg",
+        "is_image": true,
+        "image_width": 2736,
+        "image_height": 3648,
+        "uploaded_at": "2026-02-23T10:10:35.078748+00:00"
+      },
+      {
+        "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/J2zffJbVp6T1MH6Iwwtcwp9EuTxMd6bs_803beddfdcfaa1e9ffe75018d38439f50187d257e9cf31e7bd936086561bb256.jpg",
+        "thumbnails": {
+          "tiny": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/tiny/J2zffJbVp6T1MH6Iwwtcwp9EuTxMd6bs_803beddfdcfaa1e9ffe75018d38439f50187d257e9cf31e7bd936086561bb256.jpg",
+            "width": null,
+            "height": 21
+          },
+          "small": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/small/J2zffJbVp6T1MH6Iwwtcwp9EuTxMd6bs_803beddfdcfaa1e9ffe75018d38439f50187d257e9cf31e7bd936086561bb256.jpg",
+            "width": 48,
+            "height": 48
+          },
+          "card_cover": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/card_cover/J2zffJbVp6T1MH6Iwwtcwp9EuTxMd6bs_803beddfdcfaa1e9ffe75018d38439f50187d257e9cf31e7bd936086561bb256.jpg",
+            "width": 300,
+            "height": 160
+          }
+        },
+        "visible_name": "IMG_20230208_104230.jpg",
+        "name": "J2zffJbVp6T1MH6Iwwtcwp9EuTxMd6bs_803beddfdcfaa1e9ffe75018d38439f50187d257e9cf31e7bd936086561bb256.jpg",
+        "size": 1914157,
+        "mime_type": "image/jpeg",
+        "is_image": true,
+        "image_width": 2736,
+        "image_height": 3648,
+        "uploaded_at": "2026-02-23T10:10:45.350569+00:00"
+      }
+    ],
+    "Projets": [
+      "Thermokarst"
+    ],
+    "Dataloggers": [
+      "U-16389",
+      "dev:864475044275435",
+      "TPB_230811"
+    ],
+    "Altitude": "375.0",
+    "Description": "Water pressure and temperature at Bame spring",
+    "Date mise en place station": "2019-08-01",
+    "Active": "Actif",
+    "Profondeur [m]": "0.00",
+    "Déploiement": [
+      "367",
+      "499",
+      "500",
+      "501",
+      "502",
+      "677",
+      "678",
+      "679"
+    ],
+    "n° dataloggers": "3",
+    "Dataloggers pour station": [
+      "U-16389",
+      "dev:864475044275435",
+      "TPB_230811"
+    ],
+    "Data": [
+      "18/05/2026 13:23"
+    ],
+    "Coord. Est LV95 [m]": "2568170",
+    "Coord. Nord LV95 [m]": "1259534",
+    "longitude": 7.016291497504643,
+    "latitude": 47.48579383975,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 463,
+    "Nom": "GROTTE_DE_VERT_VASQUE",
+    "Est": "2552215",
+    "Nord": "1201225",
+    "Site": [
+      "Grotte de Vert"
+    ],
+    "Image": [
+      {
+        "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/h2p8AsoLPkl1Sewi8hiBZuQYxeQpGS7P_b2903d3249bfde9ecad0f370ef6a653012642b95dbd600ab2ef5e70c554a264f.jpg",
+        "thumbnails": {
+          "tiny": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/tiny/h2p8AsoLPkl1Sewi8hiBZuQYxeQpGS7P_b2903d3249bfde9ecad0f370ef6a653012642b95dbd600ab2ef5e70c554a264f.jpg",
+            "width": null,
+            "height": 21
+          },
+          "small": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/small/h2p8AsoLPkl1Sewi8hiBZuQYxeQpGS7P_b2903d3249bfde9ecad0f370ef6a653012642b95dbd600ab2ef5e70c554a264f.jpg",
+            "width": 48,
+            "height": 48
+          },
+          "card_cover": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/card_cover/h2p8AsoLPkl1Sewi8hiBZuQYxeQpGS7P_b2903d3249bfde9ecad0f370ef6a653012642b95dbd600ab2ef5e70c554a264f.jpg",
+            "width": 300,
+            "height": 160
+          }
+        },
+        "visible_name": "IMG_3030.JPG",
+        "name": "h2p8AsoLPkl1Sewi8hiBZuQYxeQpGS7P_b2903d3249bfde9ecad0f370ef6a653012642b95dbd600ab2ef5e70c554a264f.jpg",
+        "size": 201312,
+        "mime_type": "image/jpeg",
+        "is_image": true,
+        "image_width": 1000,
+        "image_height": 750,
+        "uploaded_at": "2026-12-02T08:53:56.819569+00:00"
+      },
+      {
+        "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/8lSvsX3f9V0hBErzx9mbGKQ2D51m7vML_b434924575afdf7ecaf97dd75ab8473ead4bf3719aa7371a282bce77af983363.jpg",
+        "thumbnails": {
+          "tiny": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/tiny/8lSvsX3f9V0hBErzx9mbGKQ2D51m7vML_b434924575afdf7ecaf97dd75ab8473ead4bf3719aa7371a282bce77af983363.jpg",
+            "width": null,
+            "height": 21
+          },
+          "small": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/small/8lSvsX3f9V0hBErzx9mbGKQ2D51m7vML_b434924575afdf7ecaf97dd75ab8473ead4bf3719aa7371a282bce77af983363.jpg",
+            "width": 48,
+            "height": 48
+          },
+          "card_cover": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/card_cover/8lSvsX3f9V0hBErzx9mbGKQ2D51m7vML_b434924575afdf7ecaf97dd75ab8473ead4bf3719aa7371a282bce77af983363.jpg",
+            "width": 300,
+            "height": 160
+          }
+        },
+        "visible_name": "IMG_3031.JPG",
+        "name": "8lSvsX3f9V0hBErzx9mbGKQ2D51m7vML_b434924575afdf7ecaf97dd75ab8473ead4bf3719aa7371a282bce77af983363.jpg",
+        "size": 185278,
+        "mime_type": "image/jpeg",
+        "is_image": true,
+        "image_width": 1000,
+        "image_height": 750,
+        "uploaded_at": "2026-12-02T08:54:00.407009+00:00"
+      },
+      {
+        "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/MUTU8zWHHZ4nDEkVPtqtKgol3cfXnFPq_7ce38a9fab652cf8852a56a5ee562aef951fdcc68d5489cbb9de83e7de94ff81.jpg",
+        "thumbnails": {
+          "tiny": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/tiny/MUTU8zWHHZ4nDEkVPtqtKgol3cfXnFPq_7ce38a9fab652cf8852a56a5ee562aef951fdcc68d5489cbb9de83e7de94ff81.jpg",
+            "width": null,
+            "height": 21
+          },
+          "small": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/small/MUTU8zWHHZ4nDEkVPtqtKgol3cfXnFPq_7ce38a9fab652cf8852a56a5ee562aef951fdcc68d5489cbb9de83e7de94ff81.jpg",
+            "width": 48,
+            "height": 48
+          },
+          "card_cover": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/card_cover/MUTU8zWHHZ4nDEkVPtqtKgol3cfXnFPq_7ce38a9fab652cf8852a56a5ee562aef951fdcc68d5489cbb9de83e7de94ff81.jpg",
+            "width": 300,
+            "height": 160
+          }
+        },
+        "visible_name": "IMG_3033.JPG",
+        "name": "MUTU8zWHHZ4nDEkVPtqtKgol3cfXnFPq_7ce38a9fab652cf8852a56a5ee562aef951fdcc68d5489cbb9de83e7de94ff81.jpg",
+        "size": 184972,
+        "mime_type": "image/jpeg",
+        "is_image": true,
+        "image_width": 1000,
+        "image_height": 750,
+        "uploaded_at": "2026-12-02T08:54:03.475768+00:00"
+      }
+    ],
+    "Projets": [
+      "Biodiv_NE"
+    ],
+    "Dataloggers": [
+      "TPB_230907"
+    ],
+    "Altitude": "533.4",
+    "Description": "Gours dans la salle des lacs",
+    "Date mise en place station": "2023-05-09",
+    "Active": "Actif",
+    "Profondeur [m]": "533.40",
+    "Déploiement": [
+      "37",
+      "38",
+      "39",
+      "40",
+      "1433"
+    ],
+    "n° dataloggers": "1",
+    "Dataloggers pour station": [
+      "TPB_230907"
+    ],
+    "Data": [
+      "16/09/2026 12:26"
+    ],
+    "Coord. Est LV95 [m]": "2552215",
+    "Coord. Nord LV95 [m]": "1201225",
+    "longitude": 6.8108073611246525,
+    "latitude": 46.96037564585281,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 464,
+    "Nom": "PERTE_DU_PETIT_CACHOT",
+    "Est": "2540661",
+    "Nord": "1205657",
+    "Site": [
+      "Perte du petit cachot"
+    ],
+    "Image": [],
+    "Projets": [
+      "Brévine_SENE"
+    ],
+    "Dataloggers": [],
+    "Altitude": "1036.8",
+    "Description": "Grande doline avec perte d'un ruisseau",
+    "Date mise en place station": "2024-04-19",
+    "Active": "Inactif",
+    "Profondeur [m]": "1036.80",
+    "Déploiement": [],
+    "n° dataloggers": "0",
+    "Dataloggers pour station": [],
+    "Data": [],
+    "Coord. Est LV95 [m]": "2540661",
+    "Coord. Nord LV95 [m]": "1205657",
+    "longitude": 6.658433665902567,
+    "latitude": 46.99930597696965,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 465,
+    "Nom": "VAAS_LAC1",
+    "Est": "2601185",
+    "Nord": "1123684",
+    "Site": [
+      "Grotte de la Crête de Vaas"
+    ],
+    "Image": [
+      {
+        "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/i7Kv1SL1PE3IBFjC5whiXViSy5EgouIu_7fc14ca52870be26e23eb62d65a8184d35dfaae2e6b571291d73a68cd5e8e3b3.jpg",
+        "thumbnails": {
+          "tiny": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/tiny/i7Kv1SL1PE3IBFjC5whiXViSy5EgouIu_7fc14ca52870be26e23eb62d65a8184d35dfaae2e6b571291d73a68cd5e8e3b3.jpg",
+            "width": null,
+            "height": 21
+          },
+          "small": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/small/i7Kv1SL1PE3IBFjC5whiXViSy5EgouIu_7fc14ca52870be26e23eb62d65a8184d35dfaae2e6b571291d73a68cd5e8e3b3.jpg",
+            "width": 48,
+            "height": 48
+          },
+          "card_cover": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/card_cover/i7Kv1SL1PE3IBFjC5whiXViSy5EgouIu_7fc14ca52870be26e23eb62d65a8184d35dfaae2e6b571291d73a68cd5e8e3b3.jpg",
+            "width": 300,
+            "height": 160
+          }
+        },
+        "visible_name": "IMG_20241127_095817.jpg",
+        "name": "i7Kv1SL1PE3IBFjC5whiXViSy5EgouIu_7fc14ca52870be26e23eb62d65a8184d35dfaae2e6b571291d73a68cd5e8e3b3.jpg",
+        "size": 3792282,
+        "mime_type": "image/jpeg",
+        "is_image": true,
+        "image_width": 3648,
+        "image_height": 2736,
+        "uploaded_at": "2026-12-16T11:41:41.478391+00:00"
+      },
+      {
+        "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/z6KfIlE0XfSoua7vGo6lZyw1aVBqpO7m_53ba5d4a4952d3fdc9838f8d780e9348cc01352acbd513fd4613950735fbed26.jpg",
+        "thumbnails": {
+          "tiny": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/tiny/z6KfIlE0XfSoua7vGo6lZyw1aVBqpO7m_53ba5d4a4952d3fdc9838f8d780e9348cc01352acbd513fd4613950735fbed26.jpg",
+            "width": null,
+            "height": 21
+          },
+          "small": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/small/z6KfIlE0XfSoua7vGo6lZyw1aVBqpO7m_53ba5d4a4952d3fdc9838f8d780e9348cc01352acbd513fd4613950735fbed26.jpg",
+            "width": 48,
+            "height": 48
+          },
+          "card_cover": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/card_cover/z6KfIlE0XfSoua7vGo6lZyw1aVBqpO7m_53ba5d4a4952d3fdc9838f8d780e9348cc01352acbd513fd4613950735fbed26.jpg",
+            "width": 300,
+            "height": 160
+          }
+        },
+        "visible_name": "IMG_20241127_095832.jpg",
+        "name": "z6KfIlE0XfSoua7vGo6lZyw1aVBqpO7m_53ba5d4a4952d3fdc9838f8d780e9348cc01352acbd513fd4613950735fbed26.jpg",
+        "size": 3743178,
+        "mime_type": "image/jpeg",
+        "is_image": true,
+        "image_width": 3648,
+        "image_height": 2736,
+        "uploaded_at": "2026-12-16T11:41:42.141877+00:00"
+      }
+    ],
+    "Projets": [
+      "Crête de Vaas"
+    ],
+    "Dataloggers": [
+      "21629097"
+    ],
+    "Altitude": "995.0",
+    "Description": "Lac 1 en bas de l'éboulis d'entrée. Niv. 54.5 cm le 26.11.25",
+    "Date mise en place station": "2019-11-12",
+    "Active": "Actif",
+    "Profondeur [m]": "995.00",
+    "Déploiement": [
+      "70",
+      "73",
+      "75",
+      "238",
+      "239",
+      "242",
+      "1480"
+    ],
+    "n° dataloggers": "1",
+    "Dataloggers pour station": [
+      "21629097"
+    ],
+    "Data": [
+      "07/12/2026 14:03",
+      "07/12/2026 14:29",
+      "15/12/2026 14:01"
+    ],
+    "Coord. Est LV95 [m]": "2601185",
+    "Coord. Nord LV95 [m]": "1123684",
+    "longitude": 7.454014131685703,
+    "latitude": 46.26458144177624,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 562,
+    "Nom": "VAAS_LAC2",
+    "Est": "2601166",
+    "Nord": "1123747",
+    "Site": [
+      "Grotte de la Crête de Vaas"
+    ],
+    "Image": [
+      {
+        "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/n2K1h0tl2lYDg0jkzBZhUdvX5sJfrfPk_dad5ef05365728b94732b1404ccb83096516b857597dba3b60827a0ee91c045f.jpg",
+        "thumbnails": {
+          "tiny": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/tiny/n2K1h0tl2lYDg0jkzBZhUdvX5sJfrfPk_dad5ef05365728b94732b1404ccb83096516b857597dba3b60827a0ee91c045f.jpg",
+            "width": null,
+            "height": 21
+          },
+          "small": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/small/n2K1h0tl2lYDg0jkzBZhUdvX5sJfrfPk_dad5ef05365728b94732b1404ccb83096516b857597dba3b60827a0ee91c045f.jpg",
+            "width": 48,
+            "height": 48
+          },
+          "card_cover": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/card_cover/n2K1h0tl2lYDg0jkzBZhUdvX5sJfrfPk_dad5ef05365728b94732b1404ccb83096516b857597dba3b60827a0ee91c045f.jpg",
+            "width": 300,
+            "height": 160
+          }
+        },
+        "visible_name": "IMG_20251126_105030_1.jpg",
+        "name": "n2K1h0tl2lYDg0jkzBZhUdvX5sJfrfPk_dad5ef05365728b94732b1404ccb83096516b857597dba3b60827a0ee91c045f.jpg",
+        "size": 2700621,
+        "mime_type": "image/jpeg",
+        "is_image": true,
+        "image_width": 3648,
+        "image_height": 2736,
+        "uploaded_at": "2025-12-12T10:20:24.090654+00:00"
+      },
+      {
+        "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/djGeFTSksPf47zltF0eV3StmfkCEPT4B_a322491588e174e92fed0f3691fd5432824abf0ea8901743d61ab6434fb60853.jpg",
+        "thumbnails": {
+          "tiny": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/tiny/djGeFTSksPf47zltF0eV3StmfkCEPT4B_a322491588e174e92fed0f3691fd5432824abf0ea8901743d61ab6434fb60853.jpg",
+            "width": null,
+            "height": 21
+          },
+          "small": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/small/djGeFTSksPf47zltF0eV3StmfkCEPT4B_a322491588e174e92fed0f3691fd5432824abf0ea8901743d61ab6434fb60853.jpg",
+            "width": 48,
+            "height": 48
+          },
+          "card_cover": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/card_cover/djGeFTSksPf47zltF0eV3StmfkCEPT4B_a322491588e174e92fed0f3691fd5432824abf0ea8901743d61ab6434fb60853.jpg",
+            "width": 300,
+            "height": 160
+          }
+        },
+        "visible_name": "IMG_20241127_112933.jpg",
+        "name": "djGeFTSksPf47zltF0eV3StmfkCEPT4B_a322491588e174e92fed0f3691fd5432824abf0ea8901743d61ab6434fb60853.jpg",
+        "size": 820631,
+        "mime_type": "image/jpeg",
+        "is_image": true,
+        "image_width": 1134,
+        "image_height": 850,
+        "uploaded_at": "2025-12-12T10:31:32.292018+00:00"
+      }
+    ],
+    "Projets": [
+      "Crête de Vaas"
+    ],
+    "Dataloggers": [
+      "1676324",
+      "U-18010"
+    ],
+    "Altitude": "540.0",
+    "Description": "Deuxièmes lac dans la Grande Salle",
+    "Date mise en place station": "2019-11-12",
+    "Active": "Actif",
+    "Profondeur [m]": "0.00",
+    "Déploiement": [
+      "71",
+      "72",
+      "74",
+      "240",
+      "241",
+      "1482"
+    ],
+    "n° dataloggers": "2",
+    "Dataloggers pour station": [
+      "1676324",
+      "U-18010"
+    ],
+    "Data": [
+      "07/12/2026 14:03",
+      "15/12/2026 14:01",
+      "16/12/2026 11:46"
+    ],
+    "Coord. Est LV95 [m]": "2601166",
+    "Coord. Nord LV95 [m]": "1123747",
+    "longitude": 7.453767844476595,
+    "latitude": 46.265148196402194,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 628,
+    "Nom": "VAAS_FOND_SALLE",
+    "Est": "2601174",
+    "Nord": "1123770",
+    "Site": [
+      "Grotte de la Crête de Vaas"
+    ],
+    "Image": [],
+    "Projets": [
+      "Crête de Vaas"
+    ],
+    "Dataloggers": [],
+    "Altitude": "540.0",
+    "Description": "Suivi température air fond des grandes salles",
+    "Date mise en place station": "2024-11-12",
+    "Active": "Inactif",
+    "Profondeur [m]": "0.00",
+    "Déploiement": [
+      "269",
+      "1481"
+    ],
+    "n° dataloggers": "0",
+    "Dataloggers pour station": [],
+    "Data": [
+      "15/12/2026 14:01"
+    ],
+    "Coord. Est LV95 [m]": "2601174",
+    "Coord. Nord LV95 [m]": "1123770",
+    "longitude": 7.453871662143402,
+    "latitude": 46.265355082349465,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 727,
+    "Nom": "MIL_AFFBURE",
+    "Est": "2567758",
+    "Nord": "1257528",
+    "Site": [
+      "Grotte de Milandre"
+    ],
+    "Image": [],
+    "Projets": [
+      "CaveSeds",
+      "Thermokarst"
+    ],
+    "Dataloggers": [
+      "TPC_240820"
+    ],
+    "Altitude": "425.0",
+    "Description": "Water pressure and temperature monitoring in the Bure tributary",
+    "Date mise en place station": "2020-12-03",
+    "Active": "Actif",
+    "Profondeur [m]": "0.00",
+    "Déploiement": [
+      "400"
+    ],
+    "n° dataloggers": "1",
+    "Dataloggers pour station": [
+      "TPC_240820"
+    ],
+    "Data": [
+      "12/05/2026 07:17",
+      "11/06/2026 09:28",
+      "16/09/2026 13:39"
+    ],
+    "Coord. Est LV95 [m]": "2567758",
+    "Coord. Nord LV95 [m]": "1257528",
+    "longitude": 7.010970562264591,
+    "latitude": 47.46773207928118,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 760,
+    "Nom": "PIEZO_COTE_H_GRANDJEAN",
+    "Est": "2547013",
+    "Nord": "1211768",
+    "Site": [
+      "Ville du Locle"
+    ],
+    "Image": [],
+    "Projets": [
+      "Locle instabilités"
+    ],
+    "Dataloggers": [],
+    "Altitude": null,
+    "Description": "Suivi niveau d'eau",
+    "Date mise en place station": "2023-08-29",
+    "Active": "Inactif",
+    "Profondeur [m]": "0.00",
+    "Déploiement": [
+      "170",
+      "1001",
+      "1293"
+    ],
+    "n° dataloggers": "0",
+    "Dataloggers pour station": [],
+    "Data": [
+      "27/11/2026 07:58",
+      "17/12/2026 08:15"
+    ],
+    "Coord. Est LV95 [m]": "2547013",
+    "Coord. Nord LV95 [m]": "1211768",
+    "longitude": 6.741230355780349,
+    "latitude": 47.05481132593206,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 761,
+    "Nom": "PIEZO_DE_LA_POSTE",
+    "Est": "2547700",
+    "Nord": "1212030",
+    "Site": [
+      "Ville du Locle"
+    ],
+    "Image": [
+      {
+        "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/osbDoxAYAQEX7zUkXwePa95Tn1mZFMJP_ffe23b194956c6c016dc8fe3e5cb564484932a3e06c6b3c9f93cf2d424d0d39a.jpg",
+        "thumbnails": {
+          "tiny": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/tiny/osbDoxAYAQEX7zUkXwePa95Tn1mZFMJP_ffe23b194956c6c016dc8fe3e5cb564484932a3e06c6b3c9f93cf2d424d0d39a.jpg",
+            "width": null,
+            "height": 21
+          },
+          "small": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/small/osbDoxAYAQEX7zUkXwePa95Tn1mZFMJP_ffe23b194956c6c016dc8fe3e5cb564484932a3e06c6b3c9f93cf2d424d0d39a.jpg",
+            "width": 48,
+            "height": 48
+          },
+          "card_cover": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/card_cover/osbDoxAYAQEX7zUkXwePa95Tn1mZFMJP_ffe23b194956c6c016dc8fe3e5cb564484932a3e06c6b3c9f93cf2d424d0d39a.jpg",
+            "width": 300,
+            "height": 160
+          }
+        },
+        "visible_name": "20260513_105252.jpg",
+        "name": "osbDoxAYAQEX7zUkXwePa95Tn1mZFMJP_ffe23b194956c6c016dc8fe3e5cb564484932a3e06c6b3c9f93cf2d424d0d39a.jpg",
+        "size": 715811,
+        "mime_type": "image/jpeg",
+        "is_image": true,
+        "image_width": 1126,
+        "image_height": 1170,
+        "uploaded_at": "2026-05-13T12:20:28.426173+00:00"
+      }
+    ],
+    "Projets": [
+      "Locle instabilités"
+    ],
+    "Dataloggers": [
+      "TPB_230809"
+    ],
+    "Altitude": null,
+    "Description": "Suivi niveau d'eau forage",
+    "Date mise en place station": "2023-08-29",
+    "Active": "Actif",
+    "Profondeur [m]": "0.00",
+    "Déploiement": [
+      "169",
+      "994",
+      "1291"
+    ],
+    "n° dataloggers": "1",
+    "Dataloggers pour station": [
+      "TPB_230809"
+    ],
+    "Data": [
+      "17/12/2026 08:16",
+      "17/12/2026 08:44"
+    ],
+    "Coord. Est LV95 [m]": "2547700",
+    "Coord. Nord LV95 [m]": "1212030",
+    "longitude": 6.750241671469873,
+    "latitude": 47.05722260755123,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 762,
+    "Nom": "PIEZO_D_JEANRICHARD35",
+    "Est": "2547534",
+    "Nord": "1211999",
+    "Site": [
+      "Ville du Locle"
+    ],
+    "Image": [
+      {
+        "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/7t8vsCfzortmpOXF91ueONVRMBxwvMc4_e3a1728255f242d1d22af4c3d60dbe42d6500e2d290ef7b92181deef54e65b92.jpg",
+        "thumbnails": {
+          "tiny": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/tiny/7t8vsCfzortmpOXF91ueONVRMBxwvMc4_e3a1728255f242d1d22af4c3d60dbe42d6500e2d290ef7b92181deef54e65b92.jpg",
+            "width": null,
+            "height": 21
+          },
+          "small": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/small/7t8vsCfzortmpOXF91ueONVRMBxwvMc4_e3a1728255f242d1d22af4c3d60dbe42d6500e2d290ef7b92181deef54e65b92.jpg",
+            "width": 48,
+            "height": 48
+          },
+          "card_cover": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/card_cover/7t8vsCfzortmpOXF91ueONVRMBxwvMc4_e3a1728255f242d1d22af4c3d60dbe42d6500e2d290ef7b92181deef54e65b92.jpg",
+            "width": 300,
+            "height": 160
+          }
+        },
+        "visible_name": "20260513_115349.jpg",
+        "name": "7t8vsCfzortmpOXF91ueONVRMBxwvMc4_e3a1728255f242d1d22af4c3d60dbe42d6500e2d290ef7b92181deef54e65b92.jpg",
+        "size": 326972,
+        "mime_type": "image/jpeg",
+        "is_image": true,
+        "image_width": 756,
+        "image_height": 765,
+        "uploaded_at": "2026-05-13T12:41:05.960528+00:00"
+      }
+    ],
+    "Projets": [
+      "Locle instabilités"
+    ],
+    "Dataloggers": [],
+    "Altitude": null,
+    "Description": "Suivi niveau d'eau",
+    "Date mise en place station": "2025-04-01",
+    "Active": "Inactif",
+    "Profondeur [m]": "0.00",
+    "Déploiement": [
+      "202",
+      "995",
+      "996",
+      "1192",
+      "1292"
+    ],
+    "n° dataloggers": "0",
+    "Dataloggers pour station": [],
+    "Data": [
+      "17/12/2026 08:16"
+    ],
+    "Coord. Est LV95 [m]": "2547534",
+    "Coord. Nord LV95 [m]": "1211999",
+    "longitude": 6.748060439985185,
+    "latitude": 47.056930624848256,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 763,
+    "Nom": "PIEZO_CRET_PERRELET",
+    "Est": "2547370",
+    "Nord": "1212020",
+    "Site": [
+      "Ville du Locle"
+    ],
+    "Image": [
+      {
+        "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/Qdu6e7CoPBYM9dSR4rS8Nu1jxIPlp588_591fb1bc2c45f0ae58efb318b3503a0249c6f591f487ab8b31c51beedc99f602.jpg",
+        "thumbnails": {
+          "tiny": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/tiny/Qdu6e7CoPBYM9dSR4rS8Nu1jxIPlp588_591fb1bc2c45f0ae58efb318b3503a0249c6f591f487ab8b31c51beedc99f602.jpg",
+            "width": null,
+            "height": 21
+          },
+          "small": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/small/Qdu6e7CoPBYM9dSR4rS8Nu1jxIPlp588_591fb1bc2c45f0ae58efb318b3503a0249c6f591f487ab8b31c51beedc99f602.jpg",
+            "width": 48,
+            "height": 48
+          },
+          "card_cover": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/card_cover/Qdu6e7CoPBYM9dSR4rS8Nu1jxIPlp588_591fb1bc2c45f0ae58efb318b3503a0249c6f591f487ab8b31c51beedc99f602.jpg",
+            "width": 300,
+            "height": 160
+          }
+        },
+        "visible_name": "cret_perrelet.jpg",
+        "name": "Qdu6e7CoPBYM9dSR4rS8Nu1jxIPlp588_591fb1bc2c45f0ae58efb318b3503a0249c6f591f487ab8b31c51beedc99f602.jpg",
+        "size": 1889848,
+        "mime_type": "image/jpeg",
+        "is_image": true,
+        "image_width": 900,
+        "image_height": 2000,
+        "uploaded_at": "2026-04-23T07:41:38.592963+00:00"
+      }
+    ],
+    "Projets": [
+      "Locle instabilités"
+    ],
+    "Dataloggers": [],
+    "Altitude": null,
+    "Description": "Suivi niveau d'eau",
+    "Date mise en place station": "2025-05-02",
+    "Active": "Inactif",
+    "Profondeur [m]": "0.00",
+    "Déploiement": [
+      "1002",
+      "1003"
+    ],
+    "n° dataloggers": "0",
+    "Dataloggers pour station": [],
+    "Data": [
+      "17/12/2026 08:16",
+      "17/12/2026 08:16"
+    ],
+    "Coord. Est LV95 [m]": "2547370",
+    "Coord. Nord LV95 [m]": "1212020",
+    "longitude": 6.745899499795593,
+    "latitude": 47.05710648091072,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 764,
+    "Nom": "PIEZO_MARAIS_OUEST",
+    "Est": "2548011",
+    "Nord": "1212397",
+    "Site": [
+      "Ville du Locle"
+    ],
+    "Image": [
+      {
+        "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/r40Rz4Thu8HMVbEG9DavMHfQg2gfhPCK_53083b7e7a4235ed41a6cc6d452bbbec8500eb4e4e4cc20d8c1baba37fccecfe.jpg",
+        "thumbnails": {
+          "tiny": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/tiny/r40Rz4Thu8HMVbEG9DavMHfQg2gfhPCK_53083b7e7a4235ed41a6cc6d452bbbec8500eb4e4e4cc20d8c1baba37fccecfe.jpg",
+            "width": null,
+            "height": 21
+          },
+          "small": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/small/r40Rz4Thu8HMVbEG9DavMHfQg2gfhPCK_53083b7e7a4235ed41a6cc6d452bbbec8500eb4e4e4cc20d8c1baba37fccecfe.jpg",
+            "width": 48,
+            "height": 48
+          },
+          "card_cover": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/card_cover/r40Rz4Thu8HMVbEG9DavMHfQg2gfhPCK_53083b7e7a4235ed41a6cc6d452bbbec8500eb4e4e4cc20d8c1baba37fccecfe.jpg",
+            "width": 300,
+            "height": 160
+          }
+        },
+        "visible_name": "marais_ouest.jpg",
+        "name": "r40Rz4Thu8HMVbEG9DavMHfQg2gfhPCK_53083b7e7a4235ed41a6cc6d452bbbec8500eb4e4e4cc20d8c1baba37fccecfe.jpg",
+        "size": 1758599,
+        "mime_type": "image/jpeg",
+        "is_image": true,
+        "image_width": 900,
+        "image_height": 2000,
+        "uploaded_at": "2026-04-23T07:43:16.649806+00:00"
+      }
+    ],
+    "Projets": [
+      "Locle instabilités"
+    ],
+    "Dataloggers": [],
+    "Altitude": null,
+    "Description": "Suivi niveau d'eau",
+    "Date mise en place station": "2025-05-02",
+    "Active": "Inactif",
+    "Profondeur [m]": "0.00",
+    "Déploiement": [
+      "1006",
+      "1007"
+    ],
+    "n° dataloggers": "0",
+    "Dataloggers pour station": [],
+    "Data": [
+      "17/12/2026 08:16",
+      "17/12/2026 08:16"
+    ],
+    "Coord. Est LV95 [m]": "2548011",
+    "Coord. Nord LV95 [m]": "1212397",
+    "longitude": 6.754292719811125,
+    "latitude": 47.06054816321513,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 765,
+    "Nom": "PIEZO_BANQUE2",
+    "Est": "2547452",
+    "Nord": "1211990",
+    "Site": [
+      "Ville du Locle"
+    ],
+    "Image": [
+      {
+        "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/WRHnAmGpSBAvx6T1VkG8ydSoFhEAzFsz_9c1f9add16087f2ca1d36edbdea69e02d47da87064b2e5edc745264916878fbf.jpeg",
+        "thumbnails": {
+          "tiny": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/tiny/WRHnAmGpSBAvx6T1VkG8ydSoFhEAzFsz_9c1f9add16087f2ca1d36edbdea69e02d47da87064b2e5edc745264916878fbf.jpeg",
+            "width": null,
+            "height": 21
+          },
+          "small": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/small/WRHnAmGpSBAvx6T1VkG8ydSoFhEAzFsz_9c1f9add16087f2ca1d36edbdea69e02d47da87064b2e5edc745264916878fbf.jpeg",
+            "width": 48,
+            "height": 48
+          },
+          "card_cover": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/card_cover/WRHnAmGpSBAvx6T1VkG8ydSoFhEAzFsz_9c1f9add16087f2ca1d36edbdea69e02d47da87064b2e5edc745264916878fbf.jpeg",
+            "width": 300,
+            "height": 160
+          }
+        },
+        "visible_name": "20260325_105836_banque2.jpeg",
+        "name": "WRHnAmGpSBAvx6T1VkG8ydSoFhEAzFsz_9c1f9add16087f2ca1d36edbdea69e02d47da87064b2e5edc745264916878fbf.jpeg",
+        "size": 4538100,
+        "mime_type": "image/jpeg",
+        "is_image": true,
+        "image_width": 2252,
+        "image_height": 4000,
+        "uploaded_at": "2026-04-23T07:48:41.878216+00:00"
+      },
+      {
+        "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/I1KcPP6YFDdRVbnjGte1YpHpKLSY27Xh_3773a3fcbe3c4db1d8a53da1b9347fdcd5e505cdfce1ca0dc544d5aec553ba23.jpeg",
+        "thumbnails": {
+          "tiny": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/tiny/I1KcPP6YFDdRVbnjGte1YpHpKLSY27Xh_3773a3fcbe3c4db1d8a53da1b9347fdcd5e505cdfce1ca0dc544d5aec553ba23.jpeg",
+            "width": null,
+            "height": 21
+          },
+          "small": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/small/I1KcPP6YFDdRVbnjGte1YpHpKLSY27Xh_3773a3fcbe3c4db1d8a53da1b9347fdcd5e505cdfce1ca0dc544d5aec553ba23.jpeg",
+            "width": 48,
+            "height": 48
+          },
+          "card_cover": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/card_cover/I1KcPP6YFDdRVbnjGte1YpHpKLSY27Xh_3773a3fcbe3c4db1d8a53da1b9347fdcd5e505cdfce1ca0dc544d5aec553ba23.jpeg",
+            "width": 300,
+            "height": 160
+          }
+        },
+        "visible_name": "20260325_105843_banque2.jpeg",
+        "name": "I1KcPP6YFDdRVbnjGte1YpHpKLSY27Xh_3773a3fcbe3c4db1d8a53da1b9347fdcd5e505cdfce1ca0dc544d5aec553ba23.jpeg",
+        "size": 4775786,
+        "mime_type": "image/jpeg",
+        "is_image": true,
+        "image_width": 2252,
+        "image_height": 4000,
+        "uploaded_at": "2026-04-23T07:48:43.282177+00:00"
+      }
+    ],
+    "Projets": [
+      "Locle instabilités"
+    ],
+    "Dataloggers": [],
+    "Altitude": null,
+    "Description": "Suivi niveau d'eau",
+    "Date mise en place station": "2025-05-02",
+    "Active": "Inactif",
+    "Profondeur [m]": "0.00",
+    "Déploiement": [
+      "997",
+      "998"
+    ],
+    "n° dataloggers": "0",
+    "Dataloggers pour station": [],
+    "Data": [
+      "27/11/2026 07:58",
+      "17/12/2026 08:15",
+      "17/12/2026 08:15"
+    ],
+    "Coord. Est LV95 [m]": "2547452",
+    "Coord. Nord LV95 [m]": "1211990",
+    "longitude": 6.746982238926149,
+    "latitude": 47.0568431625422,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 766,
+    "Nom": "PIEZO_CARREFOUR_KLAUS",
+    "Est": "2547013",
+    "Nord": "1211768",
+    "Site": [
+      "Ville du Locle"
+    ],
+    "Image": [
+      {
+        "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/O3sC8k682oJeaduoVgQD3cLKpDfR1FqA_632cbf57ab7a5ee6c7f3c73f84d3ef9f32f9544b8ed6a43c4aead93f4656d4c1.jpg",
+        "thumbnails": {
+          "tiny": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/tiny/O3sC8k682oJeaduoVgQD3cLKpDfR1FqA_632cbf57ab7a5ee6c7f3c73f84d3ef9f32f9544b8ed6a43c4aead93f4656d4c1.jpg",
+            "width": null,
+            "height": 21
+          },
+          "small": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/small/O3sC8k682oJeaduoVgQD3cLKpDfR1FqA_632cbf57ab7a5ee6c7f3c73f84d3ef9f32f9544b8ed6a43c4aead93f4656d4c1.jpg",
+            "width": 48,
+            "height": 48
+          },
+          "card_cover": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/card_cover/O3sC8k682oJeaduoVgQD3cLKpDfR1FqA_632cbf57ab7a5ee6c7f3c73f84d3ef9f32f9544b8ed6a43c4aead93f4656d4c1.jpg",
+            "width": 300,
+            "height": 160
+          }
+        },
+        "visible_name": "IMG_20250502_124747.jpg",
+        "name": "O3sC8k682oJeaduoVgQD3cLKpDfR1FqA_632cbf57ab7a5ee6c7f3c73f84d3ef9f32f9544b8ed6a43c4aead93f4656d4c1.jpg",
+        "size": 1668852,
+        "mime_type": "image/jpeg",
+        "is_image": true,
+        "image_width": 900,
+        "image_height": 2000,
+        "uploaded_at": "2026-03-06T10:47:55.120002+00:00"
+      }
+    ],
+    "Projets": [
+      "Locle instabilités"
+    ],
+    "Dataloggers": [],
+    "Altitude": null,
+    "Description": "Suivi niveau d'eau",
+    "Date mise en place station": "2025-05-02",
+    "Active": "Inactif",
+    "Profondeur [m]": "0.00",
+    "Déploiement": [
+      "999",
+      "1000"
+    ],
+    "n° dataloggers": "0",
+    "Dataloggers pour station": [],
+    "Data": [
+      "09/12/2026 16:00",
+      "09/12/2026 16:01"
+    ],
+    "Coord. Est LV95 [m]": "2547013",
+    "Coord. Nord LV95 [m]": "1211768",
+    "longitude": 6.741230355780349,
+    "latitude": 47.05481132593206,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 767,
+    "Nom": "PIEZO_D_JEANRICHARD39",
+    "Est": "2547491",
+    "Nord": "1211965",
+    "Site": [
+      "Ville du Locle"
+    ],
+    "Image": [
+      {
+        "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/uF5iiOld2TbxCgbgslBp1MrWi3r9GuTN_e8f4464685ddcf0c4a79d613bd36115c8c2c3887f4418fc6762895c630fcfd3b.jpeg",
+        "thumbnails": {
+          "tiny": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/tiny/uF5iiOld2TbxCgbgslBp1MrWi3r9GuTN_e8f4464685ddcf0c4a79d613bd36115c8c2c3887f4418fc6762895c630fcfd3b.jpeg",
+            "width": null,
+            "height": 21
+          },
+          "small": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/small/uF5iiOld2TbxCgbgslBp1MrWi3r9GuTN_e8f4464685ddcf0c4a79d613bd36115c8c2c3887f4418fc6762895c630fcfd3b.jpeg",
+            "width": 48,
+            "height": 48
+          },
+          "card_cover": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/card_cover/uF5iiOld2TbxCgbgslBp1MrWi3r9GuTN_e8f4464685ddcf0c4a79d613bd36115c8c2c3887f4418fc6762895c630fcfd3b.jpeg",
+            "width": 300,
+            "height": 160
+          }
+        },
+        "visible_name": "20260325_102744_jeanrichard39_1.jpeg",
+        "name": "uF5iiOld2TbxCgbgslBp1MrWi3r9GuTN_e8f4464685ddcf0c4a79d613bd36115c8c2c3887f4418fc6762895c630fcfd3b.jpeg",
+        "size": 487592,
+        "mime_type": "image/jpeg",
+        "is_image": true,
+        "image_width": 721,
+        "image_height": 1280,
+        "uploaded_at": "2026-04-23T07:28:38.386765+00:00"
+      },
+      {
+        "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/qjkl3U0wT5GpGvQeQX5Knv4LJKNsZwwE_6924ee2ee17f0fb3d9c7f7edd0c4aeab6eef53c82c4cbbab22de25d54cff5e89.jpeg",
+        "thumbnails": {
+          "tiny": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/tiny/qjkl3U0wT5GpGvQeQX5Knv4LJKNsZwwE_6924ee2ee17f0fb3d9c7f7edd0c4aeab6eef53c82c4cbbab22de25d54cff5e89.jpeg",
+            "width": null,
+            "height": 21
+          },
+          "small": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/small/qjkl3U0wT5GpGvQeQX5Knv4LJKNsZwwE_6924ee2ee17f0fb3d9c7f7edd0c4aeab6eef53c82c4cbbab22de25d54cff5e89.jpeg",
+            "width": 48,
+            "height": 48
+          },
+          "card_cover": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/card_cover/qjkl3U0wT5GpGvQeQX5Knv4LJKNsZwwE_6924ee2ee17f0fb3d9c7f7edd0c4aeab6eef53c82c4cbbab22de25d54cff5e89.jpeg",
+            "width": 300,
+            "height": 160
+          }
+        },
+        "visible_name": "20260325_102751_Jeanrichard39_2.jpeg",
+        "name": "qjkl3U0wT5GpGvQeQX5Knv4LJKNsZwwE_6924ee2ee17f0fb3d9c7f7edd0c4aeab6eef53c82c4cbbab22de25d54cff5e89.jpeg",
+        "size": 3485826,
+        "mime_type": "image/jpeg",
+        "is_image": true,
+        "image_width": 2252,
+        "image_height": 4000,
+        "uploaded_at": "2026-04-23T07:28:38.036034+00:00"
+      }
+    ],
+    "Projets": [
+      "Locle instabilités"
+    ],
+    "Dataloggers": [],
+    "Altitude": null,
+    "Description": "Suivi niveau d'eau",
+    "Date mise en place station": "2025-05-02",
+    "Active": "Inactif",
+    "Profondeur [m]": "0.00",
+    "Déploiement": [
+      "1004",
+      "1005"
+    ],
+    "n° dataloggers": "0",
+    "Dataloggers pour station": [],
+    "Data": [
+      "09/12/2026 16:00",
+      "09/12/2026 16:00",
+      "15/12/2026 14:50"
+    ],
+    "Coord. Est LV95 [m]": "2547491",
+    "Coord. Nord LV95 [m]": "1211965",
+    "longitude": 6.747498443323274,
+    "latitude": 47.05662139434142,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 793,
+    "Nom": "GROTTE_DE_LA_MINE",
+    "Est": "0",
+    "Nord": "0",
+    "Site": [
+      "Grotte de la Mine (Tunisie)"
+    ],
+    "Image": [],
+    "Projets": [
+      "MENA Tunisie"
+    ],
+    "Dataloggers": [
+      "U-17974",
+      "TPC_230919",
+      "10642416"
+    ],
+    "Altitude": "400.0",
+    "Description": "Suivi du climat de la grotte",
+    "Date mise en place station": "2023-12-22",
+    "Active": "Actif",
+    "Profondeur [m]": "0.00",
+    "Déploiement": [
+      "304",
+      "305",
+      "306",
+      "307"
+    ],
+    "n° dataloggers": "3",
+    "Dataloggers pour station": [
+      "U-17974",
+      "TPC_230919",
+      "10642416"
+    ],
+    "Data": [],
+    "Coord. Est LV95 [m]": "0",
+    "Coord. Nord LV95 [m]": "0",
+    "longitude": -19.91799616385958,
+    "latitude": 32.12448649090249,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 794,
+    "Nom": "TUBE_DE_LAVE_SICILE",
+    "Est": "0",
+    "Nord": "0",
+    "Site": [
+      "Sicile"
+    ],
+    "Image": [],
+    "Projets": [
+      "Italia Lava tube"
+    ],
+    "Dataloggers": [
+      "TPC_250408",
+      "TPC_250409"
+    ],
+    "Altitude": "500.0",
+    "Description": "Suivi ventilation et température tube de lave",
+    "Date mise en place station": "2025-04-09",
+    "Active": "Actif",
+    "Profondeur [m]": "0.00",
+    "Déploiement": [
+      "301",
+      "302"
+    ],
+    "n° dataloggers": "2",
+    "Dataloggers pour station": [
+      "TPC_250408",
+      "TPC_250409"
+    ],
+    "Data": [],
+    "Coord. Est LV95 [m]": "0",
+    "Coord. Nord LV95 [m]": "0",
+    "longitude": -19.91799616385958,
+    "latitude": 32.12448649090249,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 859,
+    "Nom": "SOURCE_DE_LA_SERRIERE",
+    "Est": "2559139",
+    "Nord": "1203968",
+    "Site": [
+      "Source de la Serrière"
+    ],
+    "Image": [
+      {
+        "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/EKaINzSjaBhwQop1uX5t3Afisy4zCMDG_2e245530a155bbc045ddbd4f728493183f0195f2ef10217022ff79f542f07531.jpg",
+        "thumbnails": {
+          "tiny": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/tiny/EKaINzSjaBhwQop1uX5t3Afisy4zCMDG_2e245530a155bbc045ddbd4f728493183f0195f2ef10217022ff79f542f07531.jpg",
+            "width": null,
+            "height": 21
+          },
+          "small": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/small/EKaINzSjaBhwQop1uX5t3Afisy4zCMDG_2e245530a155bbc045ddbd4f728493183f0195f2ef10217022ff79f542f07531.jpg",
+            "width": 48,
+            "height": 48
+          },
+          "card_cover": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/card_cover/EKaINzSjaBhwQop1uX5t3Afisy4zCMDG_2e245530a155bbc045ddbd4f728493183f0195f2ef10217022ff79f542f07531.jpg",
+            "width": 300,
+            "height": 160
+          }
+        },
+        "visible_name": "IMG_20230315_100731.jpg",
+        "name": "EKaINzSjaBhwQop1uX5t3Afisy4zCMDG_2e245530a155bbc045ddbd4f728493183f0195f2ef10217022ff79f542f07531.jpg",
+        "size": 3424909,
+        "mime_type": "image/jpeg",
+        "is_image": true,
+        "image_width": 1848,
+        "image_height": 3280,
+        "uploaded_at": "2026-04-22T10:08:24.682344+00:00"
+      }
+    ],
+    "Projets": [
+      "Gibet"
+    ],
+    "Dataloggers": [
+      "U-16418",
+      "TRMC 176484"
+    ],
+    "Altitude": "468.0",
+    "Description": "Sur bord droit du canal avant déversoir",
+    "Date mise en place station": "2022-10-04",
+    "Active": "Actif",
+    "Profondeur [m]": "0.00",
+    "Déploiement": [
+      "334",
+      "335",
+      "336",
+      "337"
+    ],
+    "n° dataloggers": "2",
+    "Dataloggers pour station": [
+      "U-16418",
+      "TRMC 176484"
+    ],
+    "Data": [],
+    "Coord. Est LV95 [m]": "2559139",
+    "Coord. Nord LV95 [m]": "1203968",
+    "longitude": 6.901528156897464,
+    "latitude": 46.98551207487908,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 860,
+    "Nom": "CREUX_DE_GLACE_FOND",
+    "Est": "2572908",
+    "Nord": "1222509",
+    "Site": [
+      "Glacière du Creux de Glace"
+    ],
+    "Image": [],
+    "Projets": [
+      "IceCave"
+    ],
+    "Dataloggers": [
+      "9846346"
+    ],
+    "Altitude": "1320.0",
+    "Description": "Parois au fond du Creux de Glace",
+    "Date mise en place station": "2018-07-01",
+    "Active": "Actif",
+    "Profondeur [m]": "0.00",
+    "Déploiement": [
+      "339",
+      "763"
+    ],
+    "n° dataloggers": "1",
+    "Dataloggers pour station": [
+      "9846346"
+    ],
+    "Data": [],
+    "Coord. Est LV95 [m]": "2572908",
+    "Coord. Nord LV95 [m]": "1222509",
+    "longitude": 7.081400317812165,
+    "latitude": 47.15299294274873,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 892,
+    "Nom": "MIL_MAIRA",
+    "Est": "2567086",
+    "Nord": "1257058",
+    "Site": [
+      "Grotte de Milandre"
+    ],
+    "Image": [],
+    "Projets": [
+      "CaveSeds",
+      "Thermokarst"
+    ],
+    "Dataloggers": [
+      "dev:864475044222460",
+      "TPC_250204",
+      "TPC_260120",
+      "dev:861059067949044"
+    ],
+    "Altitude": "508.8",
+    "Description": "Air monitoring inside and outside the Maira shaft",
+    "Date mise en place station": "2020-09-08",
+    "Active": "Actif",
+    "Profondeur [m]": "0.00",
+    "Déploiement": [
+      "370",
+      "691",
+      "692",
+      "693",
+      "694",
+      "695",
+      "1357",
+      "1358",
+      "1466",
+      "1467"
+    ],
+    "n° dataloggers": "4",
+    "Dataloggers pour station": [
+      "dev:864475044222460",
+      "TPC_250204",
+      "TPC_260120",
+      "dev:861059067949044"
+    ],
+    "Data": [
+      "29/08/2026 02:08",
+      "29/10/2026 08:31",
+      "30/10/2026 02:14"
+    ],
+    "Coord. Est LV95 [m]": "2567086",
+    "Coord. Nord LV95 [m]": "1257058",
+    "longitude": 7.002092236651881,
+    "latitude": 47.463471579444395,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 893,
+    "Nom": "MIL_AMONT",
+    "Est": "2567098",
+    "Nord": "1257119",
+    "Site": [
+      "Grotte de Milandre"
+    ],
+    "Image": [],
+    "Projets": [
+      "CaveSeds",
+      "Thermokarst"
+    ],
+    "Dataloggers": [
+      "TPC_240612",
+      "TPC_240528",
+      "20987271",
+      "10935617",
+      "VM_MILAMONT"
+    ],
+    "Altitude": "469.0",
+    "Description": "Water and air monitoring at Milandre upstream",
+    "Date mise en place station": "2019-08-01",
+    "Active": "Actif",
+    "Profondeur [m]": "0.00",
+    "Déploiement": [
+      "371",
+      "372",
+      "667",
+      "668",
+      "669",
+      "670",
+      "671",
+      "672",
+      "673",
+      "674",
+      "1423",
+      "1468"
+    ],
+    "n° dataloggers": "5",
+    "Dataloggers pour station": [
+      "TPC_240612",
+      "TPC_240528",
+      "20987271",
+      "10935617",
+      "VM_MILAMONT"
+    ],
+    "Data": [
+      "30/06/2026 08:01",
+      "30/06/2026 11:53",
+      "01/09/2026 09:44",
+      "15/12/2026 14:01",
+      "15/12/2026 14:01",
+      "15/12/2026 14:50",
+      "16/12/2026 11:50"
+    ],
+    "Coord. Est LV95 [m]": "2567098",
+    "Coord. Nord LV95 [m]": "1257119",
+    "longitude": 7.00224687362214,
+    "latitude": 47.464020807320686,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 927,
+    "Nom": "MONLESI_INTERIEUR",
+    "Est": "2534963",
+    "Nord": "1198962",
+    "Site": [
+      "Glacière de Monlési"
+    ],
+    "Image": [],
+    "Projets": [
+      "IceCave"
+    ],
+    "Dataloggers": [
+      "TPC_240227",
+      "TPC_230517",
+      "1037850"
+    ],
+    "Altitude": null,
+    "Description": "Loggers à l'intérieur de la glacière",
+    "Date mise en place station": "2013-08-05",
+    "Active": "Actif",
+    "Profondeur [m]": "0.00",
+    "Déploiement": [
+      "466",
+      "471",
+      "472",
+      "473",
+      "474",
+      "476",
+      "478",
+      "479"
+    ],
+    "n° dataloggers": "3",
+    "Dataloggers pour station": [
+      "TPC_240227",
+      "TPC_230517",
+      "1037850"
+    ],
+    "Data": [
+      "04/05/2026 12:57"
+    ],
+    "Coord. Est LV95 [m]": "2534963",
+    "Coord. Nord LV95 [m]": "1198962",
+    "longitude": 6.584481230744457,
+    "latitude": 46.93855196058695,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 928,
+    "Nom": "MONLESI_EXTERIEUR",
+    "Est": "2534928",
+    "Nord": "1198963",
+    "Site": [
+      "Glacière de Monlési"
+    ],
+    "Image": [],
+    "Projets": [
+      "IceCave"
+    ],
+    "Dataloggers": [],
+    "Altitude": null,
+    "Description": "Loggers à l'extérieur de la glacière",
+    "Date mise en place station": "2021-11-11",
+    "Active": "Inactif",
+    "Profondeur [m]": "0.00",
+    "Déploiement": [
+      "467",
+      "468",
+      "469",
+      "470",
+      "475",
+      "477"
+    ],
+    "n° dataloggers": "0",
+    "Dataloggers pour station": [],
+    "Data": [],
+    "Coord. Est LV95 [m]": "2534928",
+    "Coord. Nord LV95 [m]": "1198963",
+    "longitude": 6.584021457920178,
+    "latitude": 46.93855752072997,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 958,
+    "Nom": "CISA_SUPER_PLUVIO",
+    "Est": "2555047",
+    "Nord": "1218171",
+    "Site": [
+      "CISA"
+    ],
+    "Image": [],
+    "Projets": [
+      "CISA"
+    ],
+    "Dataloggers": [
+      "TPB_230502",
+      "dev:864475040530320"
+    ],
+    "Altitude": null,
+    "Description": "Première station depuis l'entrée du gouffre. environ 20 m sous la surface",
+    "Date mise en place station": "2022-02-09",
+    "Active": "Actif",
+    "Profondeur [m]": "0.00",
+    "Déploiement": [
+      "565",
+      "572",
+      "573",
+      "576",
+      "632"
+    ],
+    "n° dataloggers": "2",
+    "Dataloggers pour station": [
+      "TPB_230502",
+      "dev:864475040530320"
+    ],
+    "Data": [
+      "18/05/2026 13:23"
+    ],
+    "Coord. Est LV95 [m]": "2555047",
+    "Coord. Nord LV95 [m]": "1218171",
+    "longitude": 6.846329568920123,
+    "latitude": 47.11299920319191,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 959,
+    "Nom": "CISA_MO5",
+    "Est": "2555049",
+    "Nord": "1218156",
+    "Site": [
+      "CISA"
+    ],
+    "Image": [],
+    "Projets": [
+      "CISA"
+    ],
+    "Dataloggers": [
+      "TPB_230817",
+      "U-18052",
+      "3842"
+    ],
+    "Altitude": null,
+    "Description": "Déversoir avec sonde de pression",
+    "Date mise en place station": "2022-03-03",
+    "Active": "Actif",
+    "Profondeur [m]": "0.00",
+    "Déploiement": [
+      "566",
+      "567",
+      "569",
+      "570",
+      "571",
+      "575",
+      "577",
+      "961",
+      "963"
+    ],
+    "n° dataloggers": "3",
+    "Dataloggers pour station": [
+      "TPB_230817",
+      "U-18052",
+      "3842"
+    ],
+    "Data": [
+      "06/05/2026 12:13"
+    ],
+    "Coord. Est LV95 [m]": "2555049",
+    "Coord. Nord LV95 [m]": "1218156",
+    "longitude": 6.846357415266419,
+    "latitude": 47.1128644199796,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 960,
+    "Nom": "CISA_ABA1",
+    "Est": "2555057",
+    "Nord": "1218160",
+    "Site": [
+      "CISA"
+    ],
+    "Image": [],
+    "Projets": [
+      "CISA"
+    ],
+    "Dataloggers": [
+      "dev:864475044221132",
+      "U-16420",
+      "U-16413"
+    ],
+    "Altitude": null,
+    "Description": "Déversoir une bonne dizaine de mètre après le fond du puit principal",
+    "Date mise en place station": "2022-03-03",
+    "Active": "Actif",
+    "Profondeur [m]": "0.00",
+    "Déploiement": [
+      "568",
+      "574",
+      "631",
+      "928",
+      "930",
+      "962",
+      "1093"
+    ],
+    "n° dataloggers": "3",
+    "Dataloggers pour station": [
+      "dev:864475044221132",
+      "U-16420",
+      "U-16413"
+    ],
+    "Data": [
+      "18/05/2026 13:23"
+    ],
+    "Coord. Est LV95 [m]": "2555057",
+    "Coord. Nord LV95 [m]": "1218160",
+    "longitude": 6.846462420134782,
+    "latitude": 47.112900942884586,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 961,
+    "Nom": "CISA_ABA2",
+    "Est": "2555080",
+    "Nord": "1218155",
+    "Site": [
+      "CISA"
+    ],
+    "Image": [],
+    "Projets": [
+      "CISA"
+    ],
+    "Dataloggers": [
+      "TPC_240430",
+      "dev:864475044243284"
+    ],
+    "Altitude": null,
+    "Description": "Fond accessible de la galerie principale.",
+    "Date mise en place station": "2023-09-06",
+    "Active": "Actif",
+    "Profondeur [m]": "0.00",
+    "Déploiement": [
+      "481",
+      "532"
+    ],
+    "n° dataloggers": "2",
+    "Dataloggers pour station": [
+      "TPC_240430",
+      "dev:864475044243284"
+    ],
+    "Data": [
+      "18/05/2026 13:23"
+    ],
+    "Coord. Est LV95 [m]": "2555080",
+    "Coord. Nord LV95 [m]": "1218155",
+    "longitude": 6.846765953724307,
+    "latitude": 47.11285753442915,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 962,
+    "Nom": "CISA_AUTRE",
+    "Est": "2555048",
+    "Nord": "1218171",
+    "Site": [
+      "CISA"
+    ],
+    "Image": [
+      {
+        "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/oOvKdky5BubecxLMcd5EsqK4dMHoIdUJ_ab682add89730a31fddf279243f7da47c76f8e97857686770cb9e7f74bb1d9d2.jpg",
+        "thumbnails": {
+          "tiny": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/tiny/oOvKdky5BubecxLMcd5EsqK4dMHoIdUJ_ab682add89730a31fddf279243f7da47c76f8e97857686770cb9e7f74bb1d9d2.jpg",
+            "width": null,
+            "height": 21
+          },
+          "small": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/small/oOvKdky5BubecxLMcd5EsqK4dMHoIdUJ_ab682add89730a31fddf279243f7da47c76f8e97857686770cb9e7f74bb1d9d2.jpg",
+            "width": 48,
+            "height": 48
+          },
+          "card_cover": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/card_cover/oOvKdky5BubecxLMcd5EsqK4dMHoIdUJ_ab682add89730a31fddf279243f7da47c76f8e97857686770cb9e7f74bb1d9d2.jpg",
+            "width": 300,
+            "height": 160
+          }
+        },
+        "visible_name": "IMG_20260304_094823.jpg",
+        "name": "oOvKdky5BubecxLMcd5EsqK4dMHoIdUJ_ab682add89730a31fddf279243f7da47c76f8e97857686770cb9e7f74bb1d9d2.jpg",
+        "size": 486147,
+        "mime_type": "image/jpeg",
+        "is_image": true,
+        "image_width": 960,
+        "image_height": 1280,
+        "uploaded_at": "2026-03-04T15:57:44.356955+00:00"
+      }
+    ],
+    "Projets": [
+      "CISA"
+    ],
+    "Dataloggers": [
+      "U-17646"
+    ],
+    "Altitude": null,
+    "Description": "capteurs installés hors des stations de mesures définies (super-pluvio, MO-5, ABA-1, ABA-2)",
+    "Date mise en place station": "2020-11-30",
+    "Active": "Actif",
+    "Profondeur [m]": "0.00",
+    "Déploiement": [
+      "929"
+    ],
+    "n° dataloggers": "1",
+    "Dataloggers pour station": [
+      "U-17646"
+    ],
+    "Data": [],
+    "Coord. Est LV95 [m]": "2555048",
+    "Coord. Nord LV95 [m]": "1218171",
+    "longitude": 6.846342744399025,
+    "latitude": 47.11299927125234,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 991,
+    "Nom": "MIL_AMONTDUBIVOUAC",
+    "Est": "2567734",
+    "Nord": "1257564",
+    "Site": [
+      "Grotte de Milandre"
+    ],
+    "Image": [],
+    "Projets": [],
+    "Dataloggers": [],
+    "Altitude": null,
+    "Description": "Water pressure and temperature monitoring upstream of the Galerie du Camp",
+    "Date mise en place station": "2020-12-22",
+    "Active": "Inactif",
+    "Profondeur [m]": "0.00",
+    "Déploiement": [
+      "675"
+    ],
+    "n° dataloggers": "0",
+    "Dataloggers pour station": [],
+    "Data": [],
+    "Coord. Est LV95 [m]": "2567734",
+    "Coord. Nord LV95 [m]": "1257564",
+    "longitude": 7.0106496241497895,
+    "latitude": 47.468054677603696,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 992,
+    "Nom": "MIL_SOURCEROUGE",
+    "Est": "2567714",
+    "Nord": "1257813",
+    "Site": [
+      "Grotte de Milandre"
+    ],
+    "Image": [
+      {
+        "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/lrAA3Q3JfbRmfQHbc4H2BNW9UuRdV7Jt_0f87463a069789c1fe312ca5ef8ff181520a7b0cadd7a74cd90e6f0d52d0847b.jpg",
+        "thumbnails": {
+          "tiny": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/tiny/lrAA3Q3JfbRmfQHbc4H2BNW9UuRdV7Jt_0f87463a069789c1fe312ca5ef8ff181520a7b0cadd7a74cd90e6f0d52d0847b.jpg",
+            "width": null,
+            "height": 21
+          },
+          "small": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/small/lrAA3Q3JfbRmfQHbc4H2BNW9UuRdV7Jt_0f87463a069789c1fe312ca5ef8ff181520a7b0cadd7a74cd90e6f0d52d0847b.jpg",
+            "width": 48,
+            "height": 48
+          },
+          "card_cover": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/card_cover/lrAA3Q3JfbRmfQHbc4H2BNW9UuRdV7Jt_0f87463a069789c1fe312ca5ef8ff181520a7b0cadd7a74cd90e6f0d52d0847b.jpg",
+            "width": 300,
+            "height": 160
+          }
+        },
+        "visible_name": "IMG_20260304_102944.jpg",
+        "name": "lrAA3Q3JfbRmfQHbc4H2BNW9UuRdV7Jt_0f87463a069789c1fe312ca5ef8ff181520a7b0cadd7a74cd90e6f0d52d0847b.jpg",
+        "size": 384409,
+        "mime_type": "image/jpeg",
+        "is_image": true,
+        "image_width": 1280,
+        "image_height": 960,
+        "uploaded_at": "2026-03-04T15:55:17.638582+00:00"
+      },
+      {
+        "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/Ofn64bx9LS5DcUIq4QJBIgmWebCK8IYx_c17abf6f36e564a96a421656fc40a5bf7386410ed377229dff6e4d898dec3aaf.jpg",
+        "thumbnails": {
+          "tiny": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/tiny/Ofn64bx9LS5DcUIq4QJBIgmWebCK8IYx_c17abf6f36e564a96a421656fc40a5bf7386410ed377229dff6e4d898dec3aaf.jpg",
+            "width": null,
+            "height": 21
+          },
+          "small": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/small/Ofn64bx9LS5DcUIq4QJBIgmWebCK8IYx_c17abf6f36e564a96a421656fc40a5bf7386410ed377229dff6e4d898dec3aaf.jpg",
+            "width": 48,
+            "height": 48
+          },
+          "card_cover": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/card_cover/Ofn64bx9LS5DcUIq4QJBIgmWebCK8IYx_c17abf6f36e564a96a421656fc40a5bf7386410ed377229dff6e4d898dec3aaf.jpg",
+            "width": 300,
+            "height": 160
+          }
+        },
+        "visible_name": "IMG_20260304_102950.jpg",
+        "name": "Ofn64bx9LS5DcUIq4QJBIgmWebCK8IYx_c17abf6f36e564a96a421656fc40a5bf7386410ed377229dff6e4d898dec3aaf.jpg",
+        "size": 424042,
+        "mime_type": "image/jpeg",
+        "is_image": true,
+        "image_width": 1280,
+        "image_height": 960,
+        "uploaded_at": "2026-03-04T15:55:17.942780+00:00"
+      }
+    ],
+    "Projets": [
+      "CaveSeds"
+    ],
+    "Dataloggers": [
+      "TRMC 127769",
+      "TPC_261208"
+    ],
+    "Altitude": null,
+    "Description": "Water fluorescence monitoring (measurements every 120 seconds)",
+    "Date mise en place station": "2025-05-12",
+    "Active": "Actif",
+    "Profondeur [m]": "0.00",
+    "Déploiement": [
+      "830",
+      "899",
+      "1479"
+    ],
+    "n° dataloggers": "2",
+    "Dataloggers pour station": [
+      "TRMC 127769",
+      "TPC_261208"
+    ],
+    "Data": [],
+    "Coord. Est LV95 [m]": "2567714",
+    "Coord. Nord LV95 [m]": "1257813",
+    "longitude": 7.010366269628575,
+    "latitude": 47.470293162592014,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 993,
+    "Nom": "MIL_FORTIN",
+    "Est": "2568103",
+    "Nord": "1259339",
+    "Site": [
+      "Grotte de Milandre"
+    ],
+    "Image": [],
+    "Projets": [
+      "Milandre Labo"
+    ],
+    "Dataloggers": [
+      "TP_221003",
+      "U-16441",
+      "ANEMO_X2"
+    ],
+    "Altitude": "400.0",
+    "Description": "Air monitoring at the Fortin door",
+    "Date mise en place station": "2019-08-07",
+    "Active": "Actif",
+    "Profondeur [m]": "0.00",
+    "Déploiement": [
+      "681",
+      "682",
+      "683",
+      "684",
+      "685",
+      "686",
+      "687",
+      "688",
+      "689",
+      "690"
+    ],
+    "n° dataloggers": "3",
+    "Dataloggers pour station": [
+      "TP_221003",
+      "U-16441",
+      "ANEMO_X2"
+    ],
+    "Data": [
+      "18/09/2026 10:46"
+    ],
+    "Coord. Est LV95 [m]": "2568103",
+    "Coord. Nord LV95 [m]": "1259339",
+    "longitude": 7.0154165343977155,
+    "latitude": 47.48403679004984,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 994,
+    "Nom": "MIL_PLONGEUR",
+    "Est": "2567716",
+    "Nord": "1257664",
+    "Site": [
+      "Grotte de Milandre"
+    ],
+    "Image": [
+      {
+        "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/01geJzahYWwICtpndHCMsVmaKT8Nv56E_853da9ac6aca787927107e24d4130606725c3a49efbdd0e82b2d6cb76ab5957a.jpeg",
+        "thumbnails": {
+          "tiny": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/tiny/01geJzahYWwICtpndHCMsVmaKT8Nv56E_853da9ac6aca787927107e24d4130606725c3a49efbdd0e82b2d6cb76ab5957a.jpeg",
+            "width": null,
+            "height": 21
+          },
+          "small": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/small/01geJzahYWwICtpndHCMsVmaKT8Nv56E_853da9ac6aca787927107e24d4130606725c3a49efbdd0e82b2d6cb76ab5957a.jpeg",
+            "width": 48,
+            "height": 48
+          },
+          "card_cover": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/card_cover/01geJzahYWwICtpndHCMsVmaKT8Nv56E_853da9ac6aca787927107e24d4130606725c3a49efbdd0e82b2d6cb76ab5957a.jpeg",
+            "width": 300,
+            "height": 160
+          }
+        },
+        "visible_name": "WhatsApp Image 2026-01-20 at 23.44.27 (8).jpeg",
+        "name": "01geJzahYWwICtpndHCMsVmaKT8Nv56E_853da9ac6aca787927107e24d4130606725c3a49efbdd0e82b2d6cb76ab5957a.jpeg",
+        "size": 704818,
+        "mime_type": "image/jpeg",
+        "is_image": true,
+        "image_width": 1600,
+        "image_height": 1067,
+        "uploaded_at": "2026-03-16T08:32:49.670080+00:00"
+      },
+      {
+        "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/X1TRJsUzKQevk3Fr3WF0Puj5bhXCMCe6_ac5dafee5c9b34a837b0c479742abf58914c94c3e00b4dff74916b861db73131.jpeg",
+        "thumbnails": {
+          "tiny": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/tiny/X1TRJsUzKQevk3Fr3WF0Puj5bhXCMCe6_ac5dafee5c9b34a837b0c479742abf58914c94c3e00b4dff74916b861db73131.jpeg",
+            "width": null,
+            "height": 21
+          },
+          "small": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/small/X1TRJsUzKQevk3Fr3WF0Puj5bhXCMCe6_ac5dafee5c9b34a837b0c479742abf58914c94c3e00b4dff74916b861db73131.jpeg",
+            "width": 48,
+            "height": 48
+          },
+          "card_cover": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/card_cover/X1TRJsUzKQevk3Fr3WF0Puj5bhXCMCe6_ac5dafee5c9b34a837b0c479742abf58914c94c3e00b4dff74916b861db73131.jpeg",
+            "width": 300,
+            "height": 160
+          }
+        },
+        "visible_name": "WhatsApp Image 2026-01-20 at 23.44.27 (10).jpeg",
+        "name": "X1TRJsUzKQevk3Fr3WF0Puj5bhXCMCe6_ac5dafee5c9b34a837b0c479742abf58914c94c3e00b4dff74916b861db73131.jpeg",
+        "size": 436787,
+        "mime_type": "image/jpeg",
+        "is_image": true,
+        "image_width": 1600,
+        "image_height": 1067,
+        "uploaded_at": "2026-10-30T11:32:04.911796+00:00"
+      },
+      {
+        "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/WeSvp4an7RDRrc2T4Ztu5HDzJHwLKBuO_75613d5359299af4ec211e98c245cd968e6a52b5282634381b95e8e3f04835b4.jpeg",
+        "thumbnails": {
+          "tiny": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/tiny/WeSvp4an7RDRrc2T4Ztu5HDzJHwLKBuO_75613d5359299af4ec211e98c245cd968e6a52b5282634381b95e8e3f04835b4.jpeg",
+            "width": null,
+            "height": 21
+          },
+          "small": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/small/WeSvp4an7RDRrc2T4Ztu5HDzJHwLKBuO_75613d5359299af4ec211e98c245cd968e6a52b5282634381b95e8e3f04835b4.jpeg",
+            "width": 48,
+            "height": 48
+          },
+          "card_cover": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/card_cover/WeSvp4an7RDRrc2T4Ztu5HDzJHwLKBuO_75613d5359299af4ec211e98c245cd968e6a52b5282634381b95e8e3f04835b4.jpeg",
+            "width": 300,
+            "height": 160
+          }
+        },
+        "visible_name": "WhatsApp Image 2026-01-20 at 23.44.27 (9).jpeg",
+        "name": "WeSvp4an7RDRrc2T4Ztu5HDzJHwLKBuO_75613d5359299af4ec211e98c245cd968e6a52b5282634381b95e8e3f04835b4.jpeg",
+        "size": 601049,
+        "mime_type": "image/jpeg",
+        "is_image": true,
+        "image_width": 1067,
+        "image_height": 1600,
+        "uploaded_at": "2026-10-30T11:32:05.540239+00:00"
+      }
+    ],
+    "Projets": [
+      "CaveSeds"
+    ],
+    "Dataloggers": [
+      "TPC_250521_1"
+    ],
+    "Altitude": null,
+    "Description": "Water pressure, temperature and fluorescein tracer injection",
+    "Date mise en place station": "2020-07-03",
+    "Active": "Actif",
+    "Profondeur [m]": "0.00",
+    "Déploiement": [
+      "696",
+      "1390",
+      "1469",
+      "1470"
+    ],
+    "n° dataloggers": "1",
+    "Dataloggers pour station": [
+      "TPC_250521_1"
+    ],
+    "Data": [
+      "11/06/2026 09:02",
+      "30/10/2026 11:38",
+      "30/10/2026 11:59",
+      "30/10/2026 13:32"
+    ],
+    "Coord. Est LV95 [m]": "2567716",
+    "Coord. Nord LV95 [m]": "1257664",
+    "longitude": 7.01040361743321,
+    "latitude": 47.468953177142126,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 996,
+    "Nom": "MIL_PLONGEURAMONT",
+    "Est": "2567713",
+    "Nord": "1257620",
+    "Site": [
+      "Grotte de Milandre"
+    ],
+    "Image": [],
+    "Projets": [],
+    "Dataloggers": [],
+    "Altitude": null,
+    "Description": "Water pressure and temperature monitoring",
+    "Date mise en place station": "2020-03-07",
+    "Active": "Inactif",
+    "Profondeur [m]": "0.00",
+    "Déploiement": [
+      "697"
+    ],
+    "n° dataloggers": "0",
+    "Dataloggers pour station": [],
+    "Data": [],
+    "Coord. Est LV95 [m]": "2567713",
+    "Coord. Nord LV95 [m]": "1257620",
+    "longitude": 7.010367020991271,
+    "latitude": 47.4685572998328,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 997,
+    "Nom": "MIL_SAIVU",
+    "Est": "2567966",
+    "Nord": "1259704",
+    "Site": [
+      "Grotte de Milandre"
+    ],
+    "Image": [
+      {
+        "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/IcIGcYDdxAMte3CGZ5OIeNzlg55kCNpX_4a1738acd383d435cdd3f44103f06671c4d41299e4f8eecf2ad704d93ee5890c.jpg",
+        "thumbnails": {
+          "tiny": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/tiny/IcIGcYDdxAMte3CGZ5OIeNzlg55kCNpX_4a1738acd383d435cdd3f44103f06671c4d41299e4f8eecf2ad704d93ee5890c.jpg",
+            "width": null,
+            "height": 21
+          },
+          "small": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/small/IcIGcYDdxAMte3CGZ5OIeNzlg55kCNpX_4a1738acd383d435cdd3f44103f06671c4d41299e4f8eecf2ad704d93ee5890c.jpg",
+            "width": 48,
+            "height": 48
+          },
+          "card_cover": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/card_cover/IcIGcYDdxAMte3CGZ5OIeNzlg55kCNpX_4a1738acd383d435cdd3f44103f06671c4d41299e4f8eecf2ad704d93ee5890c.jpg",
+            "width": 300,
+            "height": 160
+          }
+        },
+        "visible_name": "IMG_20260828_101307.jpg",
+        "name": "IcIGcYDdxAMte3CGZ5OIeNzlg55kCNpX_4a1738acd383d435cdd3f44103f06671c4d41299e4f8eecf2ad704d93ee5890c.jpg",
+        "size": 432051,
+        "mime_type": "image/jpeg",
+        "is_image": true,
+        "image_width": 960,
+        "image_height": 1280,
+        "uploaded_at": "2026-09-16T12:41:32.731256+00:00"
+      }
+    ],
+    "Projets": [],
+    "Dataloggers": [
+      "dev:861059068017825"
+    ],
+    "Altitude": "373.0",
+    "Description": "Water pressure and temperature monitoring at Bame Spring. Reference measurement taken on 16 November 2026 at 16:30, with the water level 5 cm above the weir crest and 662 mm on the staff gauge.",
+    "Date mise en place station": "2019-07-03",
+    "Active": "Actif",
+    "Profondeur [m]": "0.00",
+    "Déploiement": [
+      "698",
+      "700",
+      "701",
+      "1431"
+    ],
+    "n° dataloggers": "1",
+    "Dataloggers pour station": [
+      "dev:861059068017825"
+    ],
+    "Data": [
+      "16/09/2026 12:42",
+      "17/09/2026 02:10"
+    ],
+    "Coord. Est LV95 [m]": "2567966",
+    "Coord. Nord LV95 [m]": "1259704",
+    "longitude": 7.013572552511353,
+    "latitude": 47.487312848275664,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 998,
+    "Nom": "MIL_PORTETOURISTIQUE",
+    "Est": "2568167",
+    "Nord": "1259473",
+    "Site": [
+      "Grotte de Milandre"
+    ],
+    "Image": [],
+    "Projets": [],
+    "Dataloggers": [],
+    "Altitude": "402.0",
+    "Description": "Air temperature and humidity monitoring at the tourist cave entrance",
+    "Date mise en place station": "2020-09-15",
+    "Active": "Inactif",
+    "Profondeur [m]": "0.00",
+    "Déploiement": [
+      "708",
+      "709",
+      "710",
+      "711"
+    ],
+    "n° dataloggers": "0",
+    "Dataloggers pour station": [],
+    "Data": [],
+    "Coord. Est LV95 [m]": "2568167",
+    "Coord. Nord LV95 [m]": "1259473",
+    "longitude": 7.016256063561436,
+    "latitude": 47.4852450717954,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 1057,
+    "Nom": "SOURCE_DE_LA_DOUX_A_SOYHIERES",
+    "Est": "2594745",
+    "Nord": "1249261",
+    "Site": [
+      "Haute-Borne"
+    ],
+    "Image": [],
+    "Projets": [
+      "ENNOVA Haute-Borne"
+    ],
+    "Dataloggers": [],
+    "Altitude": "410.7",
+    "Description": "Source capté à la sortie du village de SOyhière",
+    "Date mise en place station": "2025-11-06",
+    "Active": "Inactif",
+    "Profondeur [m]": "0.00",
+    "Déploiement": [
+      "897",
+      "898",
+      "900",
+      "902"
+    ],
+    "n° dataloggers": "0",
+    "Dataloggers pour station": [],
+    "Data": [],
+    "Coord. Est LV95 [m]": "2594745",
+    "Coord. Nord LV95 [m]": "1249261",
+    "longitude": 7.369019696403011,
+    "latitude": 47.39415077118031,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 1059,
+    "Nom": "SOURCE_DE_BUERGISBERG",
+    "Est": "2588028",
+    "Nord": "1249079",
+    "Site": [
+      "Haute-Borne"
+    ],
+    "Image": [],
+    "Projets": [
+      "ENNOVA Haute-Borne"
+    ],
+    "Dataloggers": [],
+    "Altitude": "783.0",
+    "Description": "Mesure fluorescence",
+    "Date mise en place station": "2025-11-06",
+    "Active": "Inactif",
+    "Profondeur [m]": "0.00",
+    "Déploiement": [
+      "901",
+      "903",
+      "904"
+    ],
+    "n° dataloggers": "0",
+    "Dataloggers pour station": [],
+    "Data": [],
+    "Coord. Est LV95 [m]": "2588028",
+    "Coord. Nord LV95 [m]": "1249079",
+    "longitude": 7.280055166153061,
+    "latitude": 47.39242516925744,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 1090,
+    "Nom": "ENTREE_PIQUEUR",
+    "Est": "2528373",
+    "Nord": "1197677",
+    "Site": [
+      "Gouffre du Piqueur"
+    ],
+    "Image": [],
+    "Projets": [
+      "Pierre-Yves"
+    ],
+    "Dataloggers": [],
+    "Altitude": "1134.0",
+    "Description": "Mesure courant d'air et temp",
+    "Date mise en place station": "2026-03-28",
+    "Active": "Inactif",
+    "Profondeur [m]": "0.00",
+    "Déploiement": [
+      "1027"
+    ],
+    "n° dataloggers": "0",
+    "Dataloggers pour station": [],
+    "Data": [
+      "11/05/2026 07:31"
+    ],
+    "Coord. Est LV95 [m]": "2528373",
+    "Coord. Nord LV95 [m]": "1197677",
+    "longitude": 6.498143261002007,
+    "latitude": 46.92631475438572,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 1123,
+    "Nom": "ABISSIO_450",
+    "Est": "0",
+    "Nord": "0",
+    "Site": [
+      "Abisso Gigi-Squisio"
+    ],
+    "Image": [],
+    "Projets": [],
+    "Dataloggers": [
+      "TPC_250521"
+    ],
+    "Altitude": "1222.0",
+    "Description": "Mesure courant d'air Italie",
+    "Date mise en place station": "2026-04-10",
+    "Active": "Actif",
+    "Profondeur [m]": "-450.00",
+    "Déploiement": [
+      "1060"
+    ],
+    "n° dataloggers": "1",
+    "Dataloggers pour station": [
+      "TPC_250521"
+    ],
+    "Data": [],
+    "Coord. Est LV95 [m]": "0",
+    "Coord. Nord LV95 [m]": "0",
+    "longitude": -19.91799616385958,
+    "latitude": 32.12448649090249,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 1156,
+    "Nom": "CISA_BIKINI",
+    "Est": "2554989",
+    "Nord": "1218184",
+    "Site": [
+      "CISA"
+    ],
+    "Image": [],
+    "Projets": [
+      "CISA"
+    ],
+    "Dataloggers": [],
+    "Altitude": "974.0",
+    "Description": "Cave Bikini test au fond du puits d'entrée pour expérience infiltration",
+    "Date mise en place station": "2026-02-27",
+    "Active": "Inactif",
+    "Profondeur [m]": "-9.00",
+    "Déploiement": [
+      "1159"
+    ],
+    "n° dataloggers": "0",
+    "Dataloggers pour station": [],
+    "Data": [
+      "18/05/2026 13:23"
+    ],
+    "Coord. Est LV95 [m]": "2554989",
+    "Coord. Nord LV95 [m]": "1218184",
+    "longitude": 6.8455640934648505,
+    "latitude": 47.113112183174884,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 1190,
+    "Nom": "FORAGE_GIBET",
+    "Est": "2559533",
+    "Nord": "1204299",
+    "Site": [
+      "Source de la Serrière"
+    ],
+    "Image": [
+      {
+        "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/hNuHbNKdK2C0duCBgpaGl2DzEwgKFKh7_c3fd1f682e3a93141133e7ba1f522f425f4ba8abc8eb26f6cb82680bb8d3edb5.jpeg",
+        "thumbnails": {
+          "tiny": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/tiny/hNuHbNKdK2C0duCBgpaGl2DzEwgKFKh7_c3fd1f682e3a93141133e7ba1f522f425f4ba8abc8eb26f6cb82680bb8d3edb5.jpeg",
+            "width": null,
+            "height": 21
+          },
+          "small": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/small/hNuHbNKdK2C0duCBgpaGl2DzEwgKFKh7_c3fd1f682e3a93141133e7ba1f522f425f4ba8abc8eb26f6cb82680bb8d3edb5.jpeg",
+            "width": 48,
+            "height": 48
+          },
+          "card_cover": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/card_cover/hNuHbNKdK2C0duCBgpaGl2DzEwgKFKh7_c3fd1f682e3a93141133e7ba1f522f425f4ba8abc8eb26f6cb82680bb8d3edb5.jpeg",
+            "width": 300,
+            "height": 160
+          }
+        },
+        "visible_name": "20260414_142531_1 - dimensioni grandi.jpeg",
+        "name": "hNuHbNKdK2C0duCBgpaGl2DzEwgKFKh7_c3fd1f682e3a93141133e7ba1f522f425f4ba8abc8eb26f6cb82680bb8d3edb5.jpeg",
+        "size": 352944,
+        "mime_type": "image/jpeg",
+        "is_image": true,
+        "image_width": 721,
+        "image_height": 1280,
+        "uploaded_at": "2026-04-23T06:09:45.321126+00:00"
+      },
+      {
+        "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/dUCLfK6i1r4Eo269mZluHKBFVQbXcoBH_65791e7411b6a016284aceae0e327b9607d29e71f77ce90598011d9108acded6.jpeg",
+        "thumbnails": {
+          "tiny": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/tiny/dUCLfK6i1r4Eo269mZluHKBFVQbXcoBH_65791e7411b6a016284aceae0e327b9607d29e71f77ce90598011d9108acded6.jpeg",
+            "width": null,
+            "height": 21
+          },
+          "small": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/small/dUCLfK6i1r4Eo269mZluHKBFVQbXcoBH_65791e7411b6a016284aceae0e327b9607d29e71f77ce90598011d9108acded6.jpeg",
+            "width": 48,
+            "height": 48
+          },
+          "card_cover": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/card_cover/dUCLfK6i1r4Eo269mZluHKBFVQbXcoBH_65791e7411b6a016284aceae0e327b9607d29e71f77ce90598011d9108acded6.jpeg",
+            "width": 300,
+            "height": 160
+          }
+        },
+        "visible_name": "20260414_142509_1 - dimensioni grandi.jpeg",
+        "name": "dUCLfK6i1r4Eo269mZluHKBFVQbXcoBH_65791e7411b6a016284aceae0e327b9607d29e71f77ce90598011d9108acded6.jpeg",
+        "size": 473380,
+        "mime_type": "image/jpeg",
+        "is_image": true,
+        "image_width": 721,
+        "image_height": 1280,
+        "uploaded_at": "2026-04-23T06:09:45.764720+00:00"
+      }
+    ],
+    "Projets": [
+      "Gibet"
+    ],
+    "Dataloggers": [
+      "U-17561",
+      "U-16437"
+    ],
+    "Altitude": "518.2",
+    "Description": "Deux sondes reefnet placées à 63 m de profondeur dans le forage (profondeur depuis le sol). H_toppiezo-H_sol = 12 cm",
+    "Date mise en place station": "2025-04-16",
+    "Active": "Actif",
+    "Profondeur [m]": "0.00",
+    "Déploiement": [
+      "1126",
+      "1127"
+    ],
+    "n° dataloggers": "2",
+    "Dataloggers pour station": [
+      "U-17561",
+      "U-16437"
+    ],
+    "Data": [
+      "07/12/2026 14:03",
+      "07/12/2026 14:03"
+    ],
+    "Coord. Est LV95 [m]": "2559533",
+    "Coord. Nord LV95 [m]": "1204299",
+    "longitude": 6.906677417083508,
+    "latitude": 46.98851359287658,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 1222,
+    "Nom": "VALLORBE_BLOCS_N2",
+    "Est": "2516119",
+    "Nord": "1171909",
+    "Site": [
+      "Grotte de Vallorbe"
+    ],
+    "Image": [],
+    "Projets": [
+      "Vallorbe"
+    ],
+    "Dataloggers": [],
+    "Altitude": "838.0",
+    "Description": "Grotte de Vallorbe siphon des Blocs N°2",
+    "Date mise en place station": "2023-06-19",
+    "Active": "Inactif",
+    "Profondeur [m]": "0.00",
+    "Déploiement": [
+      "1258"
+    ],
+    "n° dataloggers": "0",
+    "Dataloggers pour station": [],
+    "Data": [
+      "12/05/2026 13:07"
+    ],
+    "Coord. Est LV95 [m]": "2516119",
+    "Coord. Nord LV95 [m]": "1171909",
+    "longitude": 6.341999319753239,
+    "latitude": 46.69310846900387,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 1255,
+    "Nom": "VALLORBE_GR_GAL",
+    "Est": "2516436",
+    "Nord": "1172135",
+    "Site": [
+      "Grotte de Vallorbe"
+    ],
+    "Image": [],
+    "Projets": [
+      "Vallorbe"
+    ],
+    "Dataloggers": [],
+    "Altitude": "820.0",
+    "Description": "Grotte de Vallorbe. Dans la grande Gallerie",
+    "Date mise en place station": "2023-06-19",
+    "Active": "Inactif",
+    "Profondeur [m]": "0.00",
+    "Déploiement": [
+      "1260"
+    ],
+    "n° dataloggers": "0",
+    "Dataloggers pour station": [],
+    "Data": [
+      "12/05/2026 13:10"
+    ],
+    "Coord. Est LV95 [m]": "2516436",
+    "Coord. Nord LV95 [m]": "1172135",
+    "longitude": 6.346101949848107,
+    "latitude": 46.695181094140025,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 1258,
+    "Nom": "VALLORBE_PISCINE",
+    "Est": "2516241",
+    "Nord": "1172030",
+    "Site": [
+      "Grotte de Vallorbe"
+    ],
+    "Image": [],
+    "Projets": [
+      "Vallorbe"
+    ],
+    "Dataloggers": [],
+    "Altitude": "810.0",
+    "Description": "Grotte de Vallorbe, La Piscine",
+    "Date mise en place station": "2023-06-19",
+    "Active": "Inactif",
+    "Profondeur [m]": "0.00",
+    "Déploiement": [
+      "1259"
+    ],
+    "n° dataloggers": "0",
+    "Dataloggers pour station": [],
+    "Data": [
+      "12/05/2026 13:12"
+    ],
+    "Coord. Est LV95 [m]": "2516241",
+    "Coord. Nord LV95 [m]": "1172030",
+    "longitude": 6.343571995184648,
+    "latitude": 46.69421216834688,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 1260,
+    "Nom": "VALLORBE_BAIGNOIRE",
+    "Est": "2516445",
+    "Nord": "1172072",
+    "Site": [
+      "Grotte de Vallorbe"
+    ],
+    "Image": [],
+    "Projets": [
+      "Vallorbe"
+    ],
+    "Dataloggers": [],
+    "Altitude": "792.0",
+    "Description": "Grotte de Vallorbe, La Baignoire",
+    "Date mise en place station": "2023-06-19",
+    "Active": "Inactif",
+    "Profondeur [m]": "0.00",
+    "Déploiement": [
+      "1261"
+    ],
+    "n° dataloggers": "0",
+    "Dataloggers pour station": [],
+    "Data": [
+      "12/05/2026 13:02"
+    ],
+    "Coord. Est LV95 [m]": "2516445",
+    "Coord. Nord LV95 [m]": "1172072",
+    "longitude": 6.346231088119,
+    "latitude": 46.69461556251992,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 1288,
+    "Nom": "VCB_ENTREE",
+    "Est": "2526425",
+    "Nord": "1199000",
+    "Site": [
+      "Grotte de Vers-chez-le-Brandt"
+    ],
+    "Image": [],
+    "Projets": [
+      "Biodiv_OFEV"
+    ],
+    "Dataloggers": [
+      "21629098"
+    ],
+    "Altitude": "0.0",
+    "Description": "En bas de l'échelle (en haut des escaliers)",
+    "Date mise en place station": "2026-05-21",
+    "Active": "Actif",
+    "Profondeur [m]": "0.00",
+    "Déploiement": [
+      "1326"
+    ],
+    "n° dataloggers": "1",
+    "Dataloggers pour station": [
+      "21629098"
+    ],
+    "Data": [],
+    "Coord. Est LV95 [m]": "2526425",
+    "Coord. Nord LV95 [m]": "1199000",
+    "longitude": 6.472353555488417,
+    "latitude": 46.93800124333527,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 1289,
+    "Nom": "VCB_LACS_PROTEGES",
+    "Est": "2526475",
+    "Nord": "1199025",
+    "Site": [
+      "Grotte de Vers-chez-le-Brandt"
+    ],
+    "Image": [],
+    "Projets": [
+      "Biodiv_OFEV"
+    ],
+    "Dataloggers": [
+      "21722235"
+    ],
+    "Altitude": "0.0",
+    "Description": "Petite zone de lacs avec un balisage pour éviter le piétinement",
+    "Date mise en place station": "2026-05-21",
+    "Active": "Actif",
+    "Profondeur [m]": "0.00",
+    "Déploiement": [
+      "1324"
+    ],
+    "n° dataloggers": "1",
+    "Dataloggers pour station": [
+      "21722235"
+    ],
+    "Data": [],
+    "Coord. Est LV95 [m]": "2526475",
+    "Coord. Nord LV95 [m]": "1199025",
+    "longitude": 6.473006104054808,
+    "latitude": 46.938231652402145,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 1290,
+    "Nom": "VCB_FOND",
+    "Est": "2526545",
+    "Nord": "1199140",
+    "Site": [
+      "Grotte de Vers-chez-le-Brandt"
+    ],
+    "Image": [],
+    "Projets": [
+      "Biodiv_OFEV"
+    ],
+    "Dataloggers": [
+      "21629097"
+    ],
+    "Altitude": "0.0",
+    "Description": "Au fond sur les derniers blocs avant la zone argileuse",
+    "Date mise en place station": "2026-05-21",
+    "Active": "Actif",
+    "Profondeur [m]": "0.00",
+    "Déploiement": [
+      "1325"
+    ],
+    "n° dataloggers": "1",
+    "Dataloggers pour station": [
+      "21629097"
+    ],
+    "Data": [],
+    "Coord. Est LV95 [m]": "2526545",
+    "Coord. Nord LV95 [m]": "1199140",
+    "longitude": 6.473906741435088,
+    "latitude": 46.939273779415274,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 1321,
+    "Nom": "LONGAIGUE_AM",
+    "Est": "2529927",
+    "Nord": "1191761",
+    "Site": [
+      "Grotte de Longaigue"
+    ],
+    "Image": [],
+    "Projets": [
+      "Thermokarst",
+      "Biodiv_NE"
+    ],
+    "Dataloggers": [
+      "TPA_230207",
+      "dev:867730051163818"
+    ],
+    "Altitude": "940.0",
+    "Description": "Entrée amont de la grotte de Longaigue",
+    "Date mise en place station": "2023-02-12",
+    "Active": "Actif",
+    "Profondeur [m]": "0.00",
+    "Déploiement": [
+      "1359",
+      "1360"
+    ],
+    "n° dataloggers": "2",
+    "Dataloggers pour station": [
+      "TPA_230207",
+      "dev:867730051163818"
+    ],
+    "Data": [
+      "02/06/2026 03:09"
+    ],
+    "Coord. Est LV95 [m]": "2529927",
+    "Coord. Nord LV95 [m]": "1191761",
+    "longitude": 6.519457545282994,
+    "latitude": 46.873268561209144,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 1354,
+    "Nom": "GLACIER_SALLE_AIGLE",
+    "Est": "2565343",
+    "Nord": "1143045",
+    "Site": [
+      "Grotte du Glacier"
+    ],
+    "Image": [
+      {
+        "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/rgSv988ejdnPuD2lKIT9ICI2BcVmaIqt_c41f94f4a38abe971724452a57162adbd5f85e43d57df44544f0a48eaf0442dc.jpg",
+        "thumbnails": {
+          "tiny": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/tiny/rgSv988ejdnPuD2lKIT9ICI2BcVmaIqt_c41f94f4a38abe971724452a57162adbd5f85e43d57df44544f0a48eaf0442dc.jpg",
+            "width": null,
+            "height": 21
+          },
+          "small": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/small/rgSv988ejdnPuD2lKIT9ICI2BcVmaIqt_c41f94f4a38abe971724452a57162adbd5f85e43d57df44544f0a48eaf0442dc.jpg",
+            "width": 48,
+            "height": 48
+          },
+          "card_cover": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/card_cover/rgSv988ejdnPuD2lKIT9ICI2BcVmaIqt_c41f94f4a38abe971724452a57162adbd5f85e43d57df44544f0a48eaf0442dc.jpg",
+            "width": 300,
+            "height": 160
+          }
+        },
+        "visible_name": "20260716_125550petit.jpg",
+        "name": "rgSv988ejdnPuD2lKIT9ICI2BcVmaIqt_c41f94f4a38abe971724452a57162adbd5f85e43d57df44544f0a48eaf0442dc.jpg",
+        "size": 1926689,
+        "mime_type": "image/jpeg",
+        "is_image": true,
+        "image_width": 3468,
+        "image_height": 4624,
+        "uploaded_at": "2026-07-22T13:43:07.392746+00:00"
+      }
+    ],
+    "Projets": [
+      "Grotte_du_glacier"
+    ],
+    "Dataloggers": [
+      "21434738"
+    ],
+    "Altitude": "1800.0",
+    "Description": "Logger de température dans la salle du trou à l'aigle. check ça pour plus d'info: O:\\Projets en cours\\PATRIMOINE\\Pat.178 Grotte_du_Glacier\\Terrain\\Monitoring_26_27\\Documentation_set_up_monitoring.docx",
+    "Date mise en place station": "2026-07-16",
+    "Active": "Actif",
+    "Profondeur [m]": "0.00",
+    "Déploiement": [
+      "1425"
+    ],
+    "n° dataloggers": "1",
+    "Dataloggers pour station": [
+      "21434738"
+    ],
+    "Data": [],
+    "Coord. Est LV95 [m]": "2565343",
+    "Coord. Nord LV95 [m]": "1143045",
+    "longitude": 6.987691193631592,
+    "latitude": 46.43784626576972,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 1355,
+    "Nom": "GLACIER_GALERIE_GLACIER",
+    "Est": "2565331",
+    "Nord": "1143052",
+    "Site": [
+      "Grotte du Glacier"
+    ],
+    "Image": [
+      {
+        "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/kJuCsJx2cqYmfgO9sXJNfY720Z6Vihlf_8c9f286c83b0aa6980f9fefa54ffa460991d82ac0b55d2118d25a2e028f5c6b7.jpg",
+        "thumbnails": {
+          "tiny": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/tiny/kJuCsJx2cqYmfgO9sXJNfY720Z6Vihlf_8c9f286c83b0aa6980f9fefa54ffa460991d82ac0b55d2118d25a2e028f5c6b7.jpg",
+            "width": null,
+            "height": 21
+          },
+          "small": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/small/kJuCsJx2cqYmfgO9sXJNfY720Z6Vihlf_8c9f286c83b0aa6980f9fefa54ffa460991d82ac0b55d2118d25a2e028f5c6b7.jpg",
+            "width": 48,
+            "height": 48
+          },
+          "card_cover": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/card_cover/kJuCsJx2cqYmfgO9sXJNfY720Z6Vihlf_8c9f286c83b0aa6980f9fefa54ffa460991d82ac0b55d2118d25a2e028f5c6b7.jpg",
+            "width": 300,
+            "height": 160
+          }
+        },
+        "visible_name": "20260716_130404_petit.jpg",
+        "name": "kJuCsJx2cqYmfgO9sXJNfY720Z6Vihlf_8c9f286c83b0aa6980f9fefa54ffa460991d82ac0b55d2118d25a2e028f5c6b7.jpg",
+        "size": 1518283,
+        "mime_type": "image/jpeg",
+        "is_image": true,
+        "image_width": 4624,
+        "image_height": 3468,
+        "uploaded_at": "2026-07-22T13:42:13.474963+00:00"
+      }
+    ],
+    "Projets": [
+      "Grotte_du_glacier"
+    ],
+    "Dataloggers": [
+      "21722236"
+    ],
+    "Altitude": "1795.0",
+    "Description": "Logger de température double entre les échelle en montant vers la salle du trou à l'aigle. 1 capteur dans ébouli froid, 1 sur était pour T°C ambiante. check ça pour plus d'info: O:\\Projets en cours\\PATRIMOINE\\Pat.178 Grotte_du_Glacier\\Terrain\\Monitoring_26_27\\Documentation_set_up_monitoring.docx",
+    "Date mise en place station": "2026-07-16",
+    "Active": "Actif",
+    "Profondeur [m]": "0.00",
+    "Déploiement": [
+      "1424"
+    ],
+    "n° dataloggers": "1",
+    "Dataloggers pour station": [
+      "21722236"
+    ],
+    "Data": [],
+    "Coord. Est LV95 [m]": "2565331",
+    "Coord. Nord LV95 [m]": "1143052",
+    "longitude": 6.987534530238858,
+    "latitude": 46.43790861177677,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 1356,
+    "Nom": "FEE_GRANDE_ENTREE",
+    "Est": "2516025",
+    "Nord": "1172655",
+    "Site": [
+      "Grotte aux fées"
+    ],
+    "Image": [],
+    "Projets": [
+      "Biodiv_OFEV"
+    ],
+    "Dataloggers": [
+      "21721991"
+    ],
+    "Altitude": "0.0",
+    "Description": "Zone d'entrée touristique (jusqu'à la porte) de la grande grotte aux fées",
+    "Date mise en place station": "2026-07-27",
+    "Active": "Actif",
+    "Profondeur [m]": "0.00",
+    "Déploiement": [
+      "1426"
+    ],
+    "n° dataloggers": "1",
+    "Dataloggers pour station": [
+      "21721991"
+    ],
+    "Data": [],
+    "Coord. Est LV95 [m]": "2516025",
+    "Coord. Nord LV95 [m]": "1172655",
+    "longitude": 6.340633856649427,
+    "latitude": 46.69980659943379,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 1358,
+    "Nom": "LE_LOCLES_LES_MONTS",
+    "Est": "2547131",
+    "Nord": "1212156",
+    "Site": [
+      "Ville du Locle"
+    ],
+    "Image": [],
+    "Projets": [
+      "Locle_Monts"
+    ],
+    "Dataloggers": [
+      "dev:864475040554528",
+      "TPC_260908"
+    ],
+    "Altitude": "1020.0",
+    "Description": "Route des Monts 24a sur mur ouest vers alcôve à 2m du sol",
+    "Date mise en place station": "2026-09-08",
+    "Active": "Actif",
+    "Profondeur [m]": "0.00",
+    "Déploiement": [
+      "1427",
+      "1428"
+    ],
+    "n° dataloggers": "2",
+    "Dataloggers pour station": [
+      "dev:864475040554528",
+      "TPC_260908"
+    ],
+    "Data": [
+      "15/09/2026 02:10"
+    ],
+    "Coord. Est LV95 [m]": "2547131",
+    "Coord. Nord LV95 [m]": "1212156",
+    "longitude": 6.742737969779403,
+    "latitude": 47.05831068728418,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 1359,
+    "Nom": "MARMOTTES_MEANDRE",
+    "Est": "2540651",
+    "Nord": "1192731",
+    "Site": [
+      "Gouffre des Marmottes"
+    ],
+    "Image": [
+      {
+        "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/jDnr9Ew5H8qoW6ufYyzXNomTexXEDv6t_72a8e23d2ee72f584be60a23bd8bb9b56e7ad080fdb7dccba7e413a604076197.jpg",
+        "thumbnails": {
+          "tiny": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/tiny/jDnr9Ew5H8qoW6ufYyzXNomTexXEDv6t_72a8e23d2ee72f584be60a23bd8bb9b56e7ad080fdb7dccba7e413a604076197.jpg",
+            "width": null,
+            "height": 21
+          },
+          "small": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/small/jDnr9Ew5H8qoW6ufYyzXNomTexXEDv6t_72a8e23d2ee72f584be60a23bd8bb9b56e7ad080fdb7dccba7e413a604076197.jpg",
+            "width": 48,
+            "height": 48
+          },
+          "card_cover": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/card_cover/jDnr9Ew5H8qoW6ufYyzXNomTexXEDv6t_72a8e23d2ee72f584be60a23bd8bb9b56e7ad080fdb7dccba7e413a604076197.jpg",
+            "width": 300,
+            "height": 160
+          }
+        },
+        "visible_name": "20260913_154237.jpg",
+        "name": "jDnr9Ew5H8qoW6ufYyzXNomTexXEDv6t_72a8e23d2ee72f584be60a23bd8bb9b56e7ad080fdb7dccba7e413a604076197.jpg",
+        "size": 235223,
+        "mime_type": "image/jpeg",
+        "is_image": true,
+        "image_width": 467,
+        "image_height": 1000,
+        "uploaded_at": "2026-09-15T09:12:30.089507+00:00"
+      },
+      {
+        "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/qJqL7K3fmCW3MA2QtS8Vq9HKt49aajuR_44d4690a6b3df025d3179d78d5d4171c02dcb8ce5f85f31246a7abfdc5c5a877.jpg",
+        "thumbnails": {
+          "tiny": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/tiny/qJqL7K3fmCW3MA2QtS8Vq9HKt49aajuR_44d4690a6b3df025d3179d78d5d4171c02dcb8ce5f85f31246a7abfdc5c5a877.jpg",
+            "width": null,
+            "height": 21
+          },
+          "small": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/small/qJqL7K3fmCW3MA2QtS8Vq9HKt49aajuR_44d4690a6b3df025d3179d78d5d4171c02dcb8ce5f85f31246a7abfdc5c5a877.jpg",
+            "width": 48,
+            "height": 48
+          },
+          "card_cover": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/card_cover/qJqL7K3fmCW3MA2QtS8Vq9HKt49aajuR_44d4690a6b3df025d3179d78d5d4171c02dcb8ce5f85f31246a7abfdc5c5a877.jpg",
+            "width": 300,
+            "height": 160
+          }
+        },
+        "visible_name": "20260913_154241.jpg",
+        "name": "qJqL7K3fmCW3MA2QtS8Vq9HKt49aajuR_44d4690a6b3df025d3179d78d5d4171c02dcb8ce5f85f31246a7abfdc5c5a877.jpg",
+        "size": 254800,
+        "mime_type": "image/jpeg",
+        "is_image": true,
+        "image_width": 467,
+        "image_height": 1000,
+        "uploaded_at": "2026-09-15T09:12:30.633205+00:00"
+      },
+      {
+        "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/5L0b59Y0UnKIwQ6qflO9vCOXiuXEDD2A_8e0bfaf1bb15a576b5689d319e610f62685e952ba1df0a50cc6cdba829d3942d.jpg",
+        "thumbnails": {
+          "tiny": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/tiny/5L0b59Y0UnKIwQ6qflO9vCOXiuXEDD2A_8e0bfaf1bb15a576b5689d319e610f62685e952ba1df0a50cc6cdba829d3942d.jpg",
+            "width": null,
+            "height": 21
+          },
+          "small": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/small/5L0b59Y0UnKIwQ6qflO9vCOXiuXEDD2A_8e0bfaf1bb15a576b5689d319e610f62685e952ba1df0a50cc6cdba829d3942d.jpg",
+            "width": 48,
+            "height": 48
+          },
+          "card_cover": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/card_cover/5L0b59Y0UnKIwQ6qflO9vCOXiuXEDD2A_8e0bfaf1bb15a576b5689d319e610f62685e952ba1df0a50cc6cdba829d3942d.jpg",
+            "width": 300,
+            "height": 160
+          }
+        },
+        "visible_name": "20260913_154247.jpg",
+        "name": "5L0b59Y0UnKIwQ6qflO9vCOXiuXEDD2A_8e0bfaf1bb15a576b5689d319e610f62685e952ba1df0a50cc6cdba829d3942d.jpg",
+        "size": 229850,
+        "mime_type": "image/jpeg",
+        "is_image": true,
+        "image_width": 467,
+        "image_height": 1000,
+        "uploaded_at": "2026-09-15T09:12:31.142266+00:00"
+      },
+      {
+        "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/All5QIS1PmgAY17SmwF7ZwNufga9IV2r_5086b06b500017089b5c726970c0b94ce7c7a69784fb2c8e9fba584b9b9603e1.jpg",
+        "thumbnails": {
+          "tiny": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/tiny/All5QIS1PmgAY17SmwF7ZwNufga9IV2r_5086b06b500017089b5c726970c0b94ce7c7a69784fb2c8e9fba584b9b9603e1.jpg",
+            "width": null,
+            "height": 21
+          },
+          "small": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/small/All5QIS1PmgAY17SmwF7ZwNufga9IV2r_5086b06b500017089b5c726970c0b94ce7c7a69784fb2c8e9fba584b9b9603e1.jpg",
+            "width": 48,
+            "height": 48
+          },
+          "card_cover": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/card_cover/All5QIS1PmgAY17SmwF7ZwNufga9IV2r_5086b06b500017089b5c726970c0b94ce7c7a69784fb2c8e9fba584b9b9603e1.jpg",
+            "width": 300,
+            "height": 160
+          }
+        },
+        "visible_name": "20260913_154257.jpg",
+        "name": "All5QIS1PmgAY17SmwF7ZwNufga9IV2r_5086b06b500017089b5c726970c0b94ce7c7a69784fb2c8e9fba584b9b9603e1.jpg",
+        "size": 247139,
+        "mime_type": "image/jpeg",
+        "is_image": true,
+        "image_width": 467,
+        "image_height": 1000,
+        "uploaded_at": "2026-09-15T09:12:31.659580+00:00"
+      }
+    ],
+    "Projets": [
+      "Pierre-Yves"
+    ],
+    "Dataloggers": [
+      "TPC_260116_1"
+    ],
+    "Altitude": "1180.0",
+    "Description": "Près du fond du gouffre dans méandre en désobstruction",
+    "Date mise en place station": "2026-09-13",
+    "Active": "Actif",
+    "Profondeur [m]": "-50.00",
+    "Déploiement": [
+      "1429"
+    ],
+    "n° dataloggers": "1",
+    "Dataloggers pour station": [
+      "TPC_260116_1"
+    ],
+    "Data": [],
+    "Coord. Est LV95 [m]": "2540651",
+    "Coord. Nord LV95 [m]": "1192731",
+    "longitude": 6.6599920238672805,
+    "latitude": 46.88303908378229,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 1361,
+    "Nom": "LA_CDF_HOTEL_DE_VILLE",
+    "Est": "2554225",
+    "Nord": "1216657",
+    "Site": [
+      "Ville de la Chaux-de-Fonds"
+    ],
+    "Image": [
+      {
+        "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/zY3QmUPaiLZOi7nw1qflVw2qJjfgbhhY_f6a827fa989efa4228904f9ccb43e22a72570e2fe94d8623736c83c1e7458798.jpg",
+        "thumbnails": {
+          "tiny": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/tiny/zY3QmUPaiLZOi7nw1qflVw2qJjfgbhhY_f6a827fa989efa4228904f9ccb43e22a72570e2fe94d8623736c83c1e7458798.jpg",
+            "width": null,
+            "height": 21
+          },
+          "small": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/small/zY3QmUPaiLZOi7nw1qflVw2qJjfgbhhY_f6a827fa989efa4228904f9ccb43e22a72570e2fe94d8623736c83c1e7458798.jpg",
+            "width": 48,
+            "height": 48
+          },
+          "card_cover": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/card_cover/zY3QmUPaiLZOi7nw1qflVw2qJjfgbhhY_f6a827fa989efa4228904f9ccb43e22a72570e2fe94d8623736c83c1e7458798.jpg",
+            "width": 300,
+            "height": 160
+          }
+        },
+        "visible_name": "IMG_20260923_145125.jpg",
+        "name": "zY3QmUPaiLZOi7nw1qflVw2qJjfgbhhY_f6a827fa989efa4228904f9ccb43e22a72570e2fe94d8623736c83c1e7458798.jpg",
+        "size": 899060,
+        "mime_type": "image/jpeg",
+        "is_image": true,
+        "image_width": 1536,
+        "image_height": 2048,
+        "uploaded_at": "2026-09-30T11:24:09.535161+00:00"
+      },
+      {
+        "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/He6ac9oUOmzGydAT1ZS9e7FojUT629s5_f691b2ed9c23070e1487a21d67627245c00f502de66ad581bc80c478b89367ec.jpg",
+        "thumbnails": {
+          "tiny": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/tiny/He6ac9oUOmzGydAT1ZS9e7FojUT629s5_f691b2ed9c23070e1487a21d67627245c00f502de66ad581bc80c478b89367ec.jpg",
+            "width": null,
+            "height": 21
+          },
+          "small": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/small/He6ac9oUOmzGydAT1ZS9e7FojUT629s5_f691b2ed9c23070e1487a21d67627245c00f502de66ad581bc80c478b89367ec.jpg",
+            "width": 48,
+            "height": 48
+          },
+          "card_cover": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/card_cover/He6ac9oUOmzGydAT1ZS9e7FojUT629s5_f691b2ed9c23070e1487a21d67627245c00f502de66ad581bc80c478b89367ec.jpg",
+            "width": 300,
+            "height": 160
+          }
+        },
+        "visible_name": "IMG_20260923_145757.jpg",
+        "name": "He6ac9oUOmzGydAT1ZS9e7FojUT629s5_f691b2ed9c23070e1487a21d67627245c00f502de66ad581bc80c478b89367ec.jpg",
+        "size": 1362086,
+        "mime_type": "image/jpeg",
+        "is_image": true,
+        "image_width": 1536,
+        "image_height": 2048,
+        "uploaded_at": "2026-09-30T11:24:11.382442+00:00"
+      }
+    ],
+    "Projets": [
+      "Infiltrations HdV"
+    ],
+    "Dataloggers": [],
+    "Altitude": "1005.0",
+    "Description": "Rue de l'Hôtel-de-Ville 48 dans le sous-sol du bâtiment",
+    "Date mise en place station": "2026-09-23",
+    "Active": "Inactif",
+    "Profondeur [m]": "0.00",
+    "Déploiement": [
+      "1432"
+    ],
+    "n° dataloggers": "0",
+    "Dataloggers pour station": [],
+    "Data": [],
+    "Coord. Est LV95 [m]": "2554225",
+    "Coord. Nord LV95 [m]": "1216657",
+    "longitude": 6.8356529944060185,
+    "latitude": 47.099324882039056,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 1396,
+    "Nom": "BALS_GOLETEN",
+    "Est": "2617815",
+    "Nord": "1239371",
+    "Site": [
+      "Balsthal"
+    ],
+    "Image": [],
+    "Projets": [
+      "KWTW Balsthal"
+    ],
+    "Dataloggers": [
+      "ARC1_3851"
+    ],
+    "Altitude": "484.0",
+    "Description": "Mesure niveau d'eau",
+    "Date mise en place station": "2026-11-04",
+    "Active": "Actif",
+    "Profondeur [m]": "0.00",
+    "Déploiement": [
+      "1471",
+      "1472",
+      "1475"
+    ],
+    "n° dataloggers": "1",
+    "Dataloggers pour station": [
+      "ARC1_3851"
+    ],
+    "Data": [
+      "06/11/2026 02:13"
+    ],
+    "Coord. Est LV95 [m]": "2617815",
+    "Coord. Nord LV95 [m]": "1239371",
+    "longitude": 7.674199340154932,
+    "latitude": 47.304979684522515,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 1397,
+    "Nom": "BALS_HUN",
+    "Est": "2618872",
+    "Nord": "1239607",
+    "Site": [
+      "Balsthal"
+    ],
+    "Image": [
+      {
+        "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/xPFmgxi4reKRA4S7vYZTTxV0wARyFbgd_9e82e5467c356d2f4031b00e43f2bb5ed42cec2ce32e44dde2133549e0b587c2.jpg",
+        "thumbnails": {
+          "tiny": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/tiny/xPFmgxi4reKRA4S7vYZTTxV0wARyFbgd_9e82e5467c356d2f4031b00e43f2bb5ed42cec2ce32e44dde2133549e0b587c2.jpg",
+            "width": null,
+            "height": 21
+          },
+          "small": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/small/xPFmgxi4reKRA4S7vYZTTxV0wARyFbgd_9e82e5467c356d2f4031b00e43f2bb5ed42cec2ce32e44dde2133549e0b587c2.jpg",
+            "width": 48,
+            "height": 48
+          },
+          "card_cover": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/card_cover/xPFmgxi4reKRA4S7vYZTTxV0wARyFbgd_9e82e5467c356d2f4031b00e43f2bb5ed42cec2ce32e44dde2133549e0b587c2.jpg",
+            "width": 300,
+            "height": 160
+          }
+        },
+        "visible_name": "IMG_20261104_164452.jpg",
+        "name": "xPFmgxi4reKRA4S7vYZTTxV0wARyFbgd_9e82e5467c356d2f4031b00e43f2bb5ed42cec2ce32e44dde2133549e0b587c2.jpg",
+        "size": 1129628,
+        "mime_type": "image/jpeg",
+        "is_image": true,
+        "image_width": 1155,
+        "image_height": 866,
+        "uploaded_at": "2026-11-05T10:03:50.604934+00:00"
+      },
+      {
+        "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/dE6YjIfj1q63pOIBqcFqQIeEfN6WYeGm_3e0a557fe121ab428abcaa0d86993cbe14e99e9220b83463b1d36f97362fb01f.jpg",
+        "thumbnails": {
+          "tiny": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/tiny/dE6YjIfj1q63pOIBqcFqQIeEfN6WYeGm_3e0a557fe121ab428abcaa0d86993cbe14e99e9220b83463b1d36f97362fb01f.jpg",
+            "width": null,
+            "height": 21
+          },
+          "small": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/small/dE6YjIfj1q63pOIBqcFqQIeEfN6WYeGm_3e0a557fe121ab428abcaa0d86993cbe14e99e9220b83463b1d36f97362fb01f.jpg",
+            "width": 48,
+            "height": 48
+          },
+          "card_cover": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/card_cover/dE6YjIfj1q63pOIBqcFqQIeEfN6WYeGm_3e0a557fe121ab428abcaa0d86993cbe14e99e9220b83463b1d36f97362fb01f.jpg",
+            "width": 300,
+            "height": 160
+          }
+        },
+        "visible_name": "IMG_20261104_105627.jpg",
+        "name": "dE6YjIfj1q63pOIBqcFqQIeEfN6WYeGm_3e0a557fe121ab428abcaa0d86993cbe14e99e9220b83463b1d36f97362fb01f.jpg",
+        "size": 602699,
+        "mime_type": "image/jpeg",
+        "is_image": true,
+        "image_width": 1155,
+        "image_height": 866,
+        "uploaded_at": "2026-11-05T10:03:51.228874+00:00"
+      },
+      {
+        "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/2TDUiPcb8G59Q3Vi9OQDHO4bhYKCDDMd_0bb8e5250907331193b77225d8b0d1ad8a06079400c2d8a3862230f1d95dda5b.jpg",
+        "thumbnails": {
+          "tiny": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/tiny/2TDUiPcb8G59Q3Vi9OQDHO4bhYKCDDMd_0bb8e5250907331193b77225d8b0d1ad8a06079400c2d8a3862230f1d95dda5b.jpg",
+            "width": null,
+            "height": 21
+          },
+          "small": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/small/2TDUiPcb8G59Q3Vi9OQDHO4bhYKCDDMd_0bb8e5250907331193b77225d8b0d1ad8a06079400c2d8a3862230f1d95dda5b.jpg",
+            "width": 48,
+            "height": 48
+          },
+          "card_cover": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/card_cover/2TDUiPcb8G59Q3Vi9OQDHO4bhYKCDDMd_0bb8e5250907331193b77225d8b0d1ad8a06079400c2d8a3862230f1d95dda5b.jpg",
+            "width": 300,
+            "height": 160
+          }
+        },
+        "visible_name": "IMG_20261104_091216.jpg",
+        "name": "2TDUiPcb8G59Q3Vi9OQDHO4bhYKCDDMd_0bb8e5250907331193b77225d8b0d1ad8a06079400c2d8a3862230f1d95dda5b.jpg",
+        "size": 1102623,
+        "mime_type": "image/jpeg",
+        "is_image": true,
+        "image_width": 1155,
+        "image_height": 866,
+        "uploaded_at": "2026-11-05T10:03:51.834615+00:00"
+      }
+    ],
+    "Projets": [
+      "KWTW Balsthal"
+    ],
+    "Dataloggers": [
+      "TRMC 384810"
+    ],
+    "Altitude": "482.0",
+    "Description": "Mesure H, Turb, K, T",
+    "Date mise en place station": "2026-11-04",
+    "Active": "Actif",
+    "Profondeur [m]": "0.00",
+    "Déploiement": [
+      "1473"
+    ],
+    "n° dataloggers": "1",
+    "Dataloggers pour station": [
+      "TRMC 384810"
+    ],
+    "Data": [
+      "11/11/2026 13:34"
+    ],
+    "Coord. Est LV95 [m]": "2618872",
+    "Coord. Nord LV95 [m]": "1239607",
+    "longitude": 7.688186181804754,
+    "latitude": 47.307073065161504,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 1398,
+    "Nom": "BALS_GARBI",
+    "Est": "2619711",
+    "Nord": "1238754",
+    "Site": [
+      "Balsthal"
+    ],
+    "Image": [
+      {
+        "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/fa7S4zXRFKIGCpfQ888Eyt4gpza1Kx2h_ce0d1b20587a1c996c38ba5da9b82549c9a2421029ee1e9082fd9ff23ac54d48.jpg",
+        "thumbnails": {
+          "tiny": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/tiny/fa7S4zXRFKIGCpfQ888Eyt4gpza1Kx2h_ce0d1b20587a1c996c38ba5da9b82549c9a2421029ee1e9082fd9ff23ac54d48.jpg",
+            "width": null,
+            "height": 21
+          },
+          "small": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/small/fa7S4zXRFKIGCpfQ888Eyt4gpza1Kx2h_ce0d1b20587a1c996c38ba5da9b82549c9a2421029ee1e9082fd9ff23ac54d48.jpg",
+            "width": 48,
+            "height": 48
+          },
+          "card_cover": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/card_cover/fa7S4zXRFKIGCpfQ888Eyt4gpza1Kx2h_ce0d1b20587a1c996c38ba5da9b82549c9a2421029ee1e9082fd9ff23ac54d48.jpg",
+            "width": 300,
+            "height": 160
+          }
+        },
+        "visible_name": "IMG_20261104_160132.jpg",
+        "name": "fa7S4zXRFKIGCpfQ888Eyt4gpza1Kx2h_ce0d1b20587a1c996c38ba5da9b82549c9a2421029ee1e9082fd9ff23ac54d48.jpg",
+        "size": 680796,
+        "mime_type": "image/jpeg",
+        "is_image": true,
+        "image_width": 1155,
+        "image_height": 866,
+        "uploaded_at": "2026-11-05T10:06:02.022153+00:00"
+      },
+      {
+        "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/vpEEl1VRSrdnvDqX42dZJ85SIqWuCtjJ_09f1aebbae55cf8bd05845f9d939c1c35db5d34cf33e0e7ead00848604c392aa.jpg",
+        "thumbnails": {
+          "tiny": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/tiny/vpEEl1VRSrdnvDqX42dZJ85SIqWuCtjJ_09f1aebbae55cf8bd05845f9d939c1c35db5d34cf33e0e7ead00848604c392aa.jpg",
+            "width": null,
+            "height": 21
+          },
+          "small": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/small/vpEEl1VRSrdnvDqX42dZJ85SIqWuCtjJ_09f1aebbae55cf8bd05845f9d939c1c35db5d34cf33e0e7ead00848604c392aa.jpg",
+            "width": 48,
+            "height": 48
+          },
+          "card_cover": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/card_cover/vpEEl1VRSrdnvDqX42dZJ85SIqWuCtjJ_09f1aebbae55cf8bd05845f9d939c1c35db5d34cf33e0e7ead00848604c392aa.jpg",
+            "width": 300,
+            "height": 160
+          }
+        },
+        "visible_name": "IMG_20261104_160143_1.jpg",
+        "name": "vpEEl1VRSrdnvDqX42dZJ85SIqWuCtjJ_09f1aebbae55cf8bd05845f9d939c1c35db5d34cf33e0e7ead00848604c392aa.jpg",
+        "size": 754346,
+        "mime_type": "image/jpeg",
+        "is_image": true,
+        "image_width": 866,
+        "image_height": 1155,
+        "uploaded_at": "2026-11-05T10:06:02.623358+00:00"
+      },
+      {
+        "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/EgqfRqueWyMa4jLYBOJKlsNOirRVTTmd_027d7454e32bface8b8c17016bf37200feb3aff4aa46bbb364395bae4dbbcff6.jpg",
+        "thumbnails": {
+          "tiny": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/tiny/EgqfRqueWyMa4jLYBOJKlsNOirRVTTmd_027d7454e32bface8b8c17016bf37200feb3aff4aa46bbb364395bae4dbbcff6.jpg",
+            "width": null,
+            "height": 21
+          },
+          "small": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/small/EgqfRqueWyMa4jLYBOJKlsNOirRVTTmd_027d7454e32bface8b8c17016bf37200feb3aff4aa46bbb364395bae4dbbcff6.jpg",
+            "width": 48,
+            "height": 48
+          },
+          "card_cover": {
+            "url": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/card_cover/EgqfRqueWyMa4jLYBOJKlsNOirRVTTmd_027d7454e32bface8b8c17016bf37200feb3aff4aa46bbb364395bae4dbbcff6.jpg",
+            "width": 300,
+            "height": 160
+          }
+        },
+        "visible_name": "IMG_20261104_160145.jpg",
+        "name": "EgqfRqueWyMa4jLYBOJKlsNOirRVTTmd_027d7454e32bface8b8c17016bf37200feb3aff4aa46bbb364395bae4dbbcff6.jpg",
+        "size": 558555,
+        "mime_type": "image/jpeg",
+        "is_image": true,
+        "image_width": 866,
+        "image_height": 1155,
+        "uploaded_at": "2026-11-05T10:06:03.197893+00:00"
+      }
+    ],
+    "Projets": [
+      "KWTW Balsthal"
+    ],
+    "Dataloggers": [
+      "TRMC 384766"
+    ],
+    "Altitude": "477.0",
+    "Description": "Mesure H, Turb, K, T",
+    "Date mise en place station": "2026-11-04",
+    "Active": "Actif",
+    "Profondeur [m]": "0.00",
+    "Déploiement": [
+      "1474"
+    ],
+    "n° dataloggers": "1",
+    "Dataloggers pour station": [
+      "TRMC 384766"
+    ],
+    "Data": [
+      "11/11/2026 13:34"
+    ],
+    "Coord. Est LV95 [m]": "2619711",
+    "Coord. Nord LV95 [m]": "1238754",
+    "longitude": 7.6992435387680445,
+    "latitude": 47.299376381157,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 1400,
+    "Nom": "21_C_356 MSC",
+    "Est": "2614939",
+    "Nord": "1263993",
+    "Site": [
+      "Muttenz"
+    ],
+    "Image": [],
+    "Projets": [
+      "Muttenz Erdfall"
+    ],
+    "Dataloggers": [
+      "dev:864475044210895"
+    ],
+    "Altitude": "285.3",
+    "Description": "Forage MSC Muttenz",
+    "Date mise en place station": "2023-10-04",
+    "Active": "Actif",
+    "Profondeur [m]": "205.00",
+    "Déploiement": [
+      "1476",
+      "1478"
+    ],
+    "n° dataloggers": "1",
+    "Dataloggers pour station": [
+      "dev:864475044210895"
+    ],
+    "Data": [
+      "10/11/2026 12:51"
+    ],
+    "Coord. Est LV95 [m]": "2614939",
+    "Coord. Nord LV95 [m]": "1263993",
+    "longitude": 7.636989041847132,
+    "latitude": 47.526503827453524,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 1401,
+    "Nom": "21_C_359 MMA",
+    "Est": "2614660",
+    "Nord": "1264395",
+    "Site": [
+      "Muttenz"
+    ],
+    "Image": [],
+    "Projets": [
+      "Muttenz Erdfall"
+    ],
+    "Dataloggers": [],
+    "Altitude": "283.6",
+    "Description": "Forage MMA Muttenz",
+    "Date mise en place station": "2023-11-02",
+    "Active": "Inactif",
+    "Profondeur [m]": "160.00",
+    "Déploiement": [
+      "1477"
+    ],
+    "n° dataloggers": "0",
+    "Dataloggers pour station": [],
+    "Data": [],
+    "Coord. Est LV95 [m]": "2614660",
+    "Coord. Nord LV95 [m]": "1264395",
+    "longitude": 7.633297554385165,
+    "latitude": 47.53012558594628,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 1402,
+    "Nom": "MIL_GRANDECASCADE",
+    "Est": "2567403",
+    "Nord": "1257483",
+    "Site": [
+      "Grotte de Milandre"
+    ],
+    "Image": [],
+    "Projets": [],
+    "Dataloggers": [],
+    "Altitude": "445.0",
+    "Description": "Water discharge, conductance and temperature monitoring",
+    "Date mise en place station": null,
+    "Active": "Inactif",
+    "Profondeur [m]": "0.00",
+    "Déploiement": [],
+    "n° dataloggers": "0",
+    "Dataloggers pour station": [],
+    "Data": [],
+    "Coord. Est LV95 [m]": "2567403",
+    "Coord. Nord LV95 [m]": "1257483",
+    "longitude": 7.00626529561936,
+    "latitude": 47.46730980428643,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 1403,
+    "Nom": "MIL_GRATTEROCHE",
+    "Est": "2567130",
+    "Nord": "1257301",
+    "Site": [
+      "Grotte de Milandre"
+    ],
+    "Image": [],
+    "Projets": [],
+    "Dataloggers": [],
+    "Altitude": null,
+    "Description": "Water and air monitoring at Gratte-Roche gallery",
+    "Date mise en place station": null,
+    "Active": "Inactif",
+    "Profondeur [m]": "0.00",
+    "Déploiement": [],
+    "n° dataloggers": "0",
+    "Dataloggers pour station": [],
+    "Data": [],
+    "Coord. Est LV95 [m]": "2567130",
+    "Coord. Nord LV95 [m]": "1257301",
+    "longitude": 7.002657825430509,
+    "latitude": 47.46565929476605,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 1404,
+    "Nom": "MIL_FISSUREDROITE",
+    "Est": "2567329",
+    "Nord": "1257469",
+    "Site": [
+      "Grotte de Milandre"
+    ],
+    "Image": [],
+    "Projets": [],
+    "Dataloggers": [],
+    "Altitude": null,
+    "Description": "Water temperature and pH monitoring",
+    "Date mise en place station": null,
+    "Active": "Inactif",
+    "Profondeur [m]": "0.00",
+    "Déploiement": [],
+    "n° dataloggers": "0",
+    "Dataloggers pour station": [],
+    "Data": [],
+    "Coord. Est LV95 [m]": "2567329",
+    "Coord. Nord LV95 [m]": "1257469",
+    "longitude": 7.005284828325359,
+    "latitude": 47.467180207561185,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 1405,
+    "Nom": "MIL_FAUSSESOURCE",
+    "Est": "2567720",
+    "Nord": "1257966",
+    "Site": [
+      "Grotte de Milandre"
+    ],
+    "Image": [],
+    "Projets": [],
+    "Dataloggers": [],
+    "Altitude": "412.0",
+    "Description": "Water discharge monitoring at the small tributary on the left bank of the river, 260 m downstream of Source Rouge",
+    "Date mise en place station": null,
+    "Active": "Inactif",
+    "Profondeur [m]": "0.00",
+    "Déploiement": [],
+    "n° dataloggers": "0",
+    "Dataloggers pour station": [],
+    "Data": [],
+    "Coord. Est LV95 [m]": "2567720",
+    "Coord. Nord LV95 [m]": "1257966",
+    "longitude": 7.010434745836841,
+    "latitude": 47.47166951672148,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 1406,
+    "Nom": "MIL_FONT",
+    "Est": "2568020",
+    "Nord": "1260313",
+    "Site": [
+      "Grotte de Milandre"
+    ],
+    "Image": [],
+    "Projets": [],
+    "Dataloggers": [],
+    "Altitude": "370.3",
+    "Description": "Water discharge and conductance monitoring at La Font spring",
+    "Date mise en place station": null,
+    "Active": "Inactif",
+    "Profondeur [m]": "0.00",
+    "Déploiement": [],
+    "n° dataloggers": "0",
+    "Dataloggers pour station": [],
+    "Data": [],
+    "Coord. Est LV95 [m]": "2568020",
+    "Coord. Nord LV95 [m]": "1260313",
+    "longitude": 7.014245209399356,
+    "latitude": 47.492792704855866,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 1407,
+    "Nom": "MIL_ECHELLEBASEMAIRA",
+    "Est": "2567084",
+    "Nord": "1257069",
+    "Site": [
+      "Grotte de Milandre"
+    ],
+    "Image": [],
+    "Projets": [],
+    "Dataloggers": [],
+    "Altitude": "475.0",
+    "Description": "Water discharge (pluviometer), conductance and temperature monitoring at the base of the third ladder (Maira shaft)",
+    "Date mise en place station": null,
+    "Active": "Inactif",
+    "Profondeur [m]": "0.00",
+    "Déploiement": [],
+    "n° dataloggers": "0",
+    "Dataloggers pour station": [],
+    "Data": [],
+    "Coord. Est LV95 [m]": "2567084",
+    "Coord. Nord LV95 [m]": "1257069",
+    "longitude": 7.002064897495534,
+    "latitude": 47.46357041157478,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 1408,
+    "Nom": "MIL_ENTONNOIR",
+    "Est": "2567103",
+    "Nord": "1257146",
+    "Site": [
+      "Grotte de Milandre"
+    ],
+    "Image": [],
+    "Projets": [],
+    "Dataloggers": [],
+    "Altitude": "465.0",
+    "Description": "Water discharge, conductance and temperature monitoring at the small tributary entering the gallery roof, 60 m downstream of Milandre upstream",
+    "Date mise en place station": null,
+    "Active": "Inactif",
+    "Profondeur [m]": "0.00",
+    "Déploiement": [],
+    "n° dataloggers": "0",
+    "Dataloggers pour station": [],
+    "Data": [],
+    "Coord. Est LV95 [m]": "2567103",
+    "Coord. Nord LV95 [m]": "1257146",
+    "longitude": 7.002311189510434,
+    "latitude": 47.46426389246129,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 1409,
+    "Nom": "MIL_TUNNELNEUBOIS",
+    "Est": "2567101",
+    "Nord": "1257364",
+    "Site": [
+      "Grotte de Milandre"
+    ],
+    "Image": [],
+    "Projets": [],
+    "Dataloggers": [],
+    "Altitude": "0.0",
+    "Description": "Air monitoring inside the injection system at the Neu-Bois tunnel",
+    "Date mise en place station": null,
+    "Active": "Inactif",
+    "Profondeur [m]": "0.00",
+    "Déploiement": [],
+    "n° dataloggers": "0",
+    "Dataloggers pour station": [],
+    "Data": [],
+    "Coord. Est LV95 [m]": "2567101",
+    "Coord. Nord LV95 [m]": "1257364",
+    "longitude": 7.002268536211223,
+    "latitude": 47.46622445355122,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 1410,
+    "Nom": "MIL_CURLING",
+    "Est": "2568141",
+    "Nord": "1259418",
+    "Site": [
+      "Grotte de Milandre"
+    ],
+    "Image": [],
+    "Projets": [],
+    "Dataloggers": [],
+    "Altitude": "382.7",
+    "Description": "Water pressure and temperature monitoring",
+    "Date mise en place station": null,
+    "Active": "Inactif",
+    "Profondeur [m]": "0.00",
+    "Déploiement": [],
+    "n° dataloggers": "0",
+    "Dataloggers pour station": [],
+    "Data": [],
+    "Coord. Est LV95 [m]": "2568141",
+    "Coord. Nord LV95 [m]": "1259418",
+    "longitude": 7.015915040566457,
+    "latitude": 47.484749149112375,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 1411,
+    "Nom": "MIL_REDOX",
+    "Est": "2568134",
+    "Nord": "1259384",
+    "Site": [
+      "Grotte de Milandre"
+    ],
+    "Image": [],
+    "Projets": [],
+    "Dataloggers": [],
+    "Altitude": "378.6",
+    "Description": "Water pressure and temperature monitoring",
+    "Date mise en place station": null,
+    "Active": "Inactif",
+    "Profondeur [m]": "0.00",
+    "Déploiement": [],
+    "n° dataloggers": "0",
+    "Dataloggers pour station": [],
+    "Data": [],
+    "Coord. Est LV95 [m]": "2568134",
+    "Coord. Nord LV95 [m]": "1259384",
+    "longitude": 7.015824604160904,
+    "latitude": 47.48444301930472,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 1412,
+    "Nom": "MIL_LUNETTES",
+    "Est": "2568076",
+    "Nord": "1259310",
+    "Site": [
+      "Grotte de Milandre"
+    ],
+    "Image": [],
+    "Projets": [],
+    "Dataloggers": [],
+    "Altitude": "383.5",
+    "Description": "Water pressure and temperature monitoring",
+    "Date mise en place station": null,
+    "Active": "Inactif",
+    "Profondeur [m]": "0.00",
+    "Déploiement": [],
+    "n° dataloggers": "0",
+    "Dataloggers pour station": [],
+    "Data": [],
+    "Coord. Est LV95 [m]": "2568076",
+    "Coord. Nord LV95 [m]": "1259310",
+    "longitude": 7.015060391537099,
+    "latitude": 47.48377465511604,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 1413,
+    "Nom": "MIL_ELEPHANT",
+    "Est": "2568048",
+    "Nord": "1259303",
+    "Site": [
+      "Grotte de Milandre"
+    ],
+    "Image": [],
+    "Projets": [],
+    "Dataloggers": [],
+    "Altitude": "391.6",
+    "Description": "Water pressure and temperature monitoring",
+    "Date mise en place station": null,
+    "Active": "Inactif",
+    "Profondeur [m]": "0.00",
+    "Déploiement": [],
+    "n° dataloggers": "0",
+    "Dataloggers pour station": [],
+    "Data": [],
+    "Coord. Est LV95 [m]": "2568048",
+    "Coord. Nord LV95 [m]": "1259303",
+    "longitude": 7.014689402739183,
+    "latitude": 47.48371033419356,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 1414,
+    "Nom": "MIL_RACETRACKPLAYA",
+    "Est": "2568000",
+    "Nord": "1259297",
+    "Site": [
+      "Grotte de Milandre"
+    ],
+    "Image": [],
+    "Projets": [],
+    "Dataloggers": [],
+    "Altitude": "396.5",
+    "Description": "Water pressure and temperature monitoring",
+    "Date mise en place station": null,
+    "Active": "Inactif",
+    "Profondeur [m]": "0.00",
+    "Déploiement": [],
+    "n° dataloggers": "0",
+    "Dataloggers pour station": [],
+    "Data": [],
+    "Coord. Est LV95 [m]": "2568000",
+    "Coord. Nord LV95 [m]": "1259297",
+    "longitude": 7.014052991947283,
+    "latitude": 47.48365402985537,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 1415,
+    "Nom": "MIL_INVITRO",
+    "Est": "2568058",
+    "Nord": "1259152",
+    "Site": [
+      "Grotte de Milandre"
+    ],
+    "Image": [],
+    "Projets": [],
+    "Dataloggers": [],
+    "Altitude": "403.0",
+    "Description": "Water pressure and temperature monitoring",
+    "Date mise en place station": null,
+    "Active": "Inactif",
+    "Profondeur [m]": "0.00",
+    "Déploiement": [],
+    "n° dataloggers": "0",
+    "Dataloggers pour station": [],
+    "Data": [],
+    "Coord. Est LV95 [m]": "2568058",
+    "Coord. Nord LV95 [m]": "1259152",
+    "longitude": 7.014832932573917,
+    "latitude": 47.48235275559821,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 1416,
+    "Nom": "MIL_DIVERGENCE",
+    "Est": "2567902",
+    "Nord": "1259197",
+    "Site": [
+      "Grotte de Milandre"
+    ],
+    "Image": [],
+    "Projets": [],
+    "Dataloggers": [],
+    "Altitude": null,
+    "Description": "Water pressure and temperature monitoring",
+    "Date mise en place station": null,
+    "Active": "Inactif",
+    "Profondeur [m]": "0.00",
+    "Déploiement": [],
+    "n° dataloggers": "0",
+    "Dataloggers pour station": [],
+    "Data": [],
+    "Coord. Est LV95 [m]": "2567902",
+    "Coord. Nord LV95 [m]": "1259197",
+    "longitude": 7.012759995869793,
+    "latitude": 47.48274985722739,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 1417,
+    "Nom": "MIL_PUITS",
+    "Est": "2567902",
+    "Nord": "1259186",
+    "Site": [
+      "Grotte de Milandre"
+    ],
+    "Image": [],
+    "Projets": [],
+    "Dataloggers": [],
+    "Altitude": "379.9",
+    "Description": "Water pressure and temperature monitoring",
+    "Date mise en place station": null,
+    "Active": "Inactif",
+    "Profondeur [m]": "0.00",
+    "Déploiement": [],
+    "n° dataloggers": "0",
+    "Dataloggers pour station": [],
+    "Data": [],
+    "Coord. Est LV95 [m]": "2567902",
+    "Coord. Nord LV95 [m]": "1259186",
+    "longitude": 7.01276079041804,
+    "latitude": 47.482650925273376,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 1418,
+    "Nom": "MIL_CASCATELLE",
+    "Est": "2567908",
+    "Nord": "1259125",
+    "Site": [
+      "Grotte de Milandre"
+    ],
+    "Image": [],
+    "Projets": [],
+    "Dataloggers": [],
+    "Altitude": "382.5",
+    "Description": "Water pressure and temperature monitoring",
+    "Date mise en place station": null,
+    "Active": "Inactif",
+    "Profondeur [m]": "0.00",
+    "Déploiement": [],
+    "n° dataloggers": "0",
+    "Dataloggers pour station": [],
+    "Data": [],
+    "Coord. Est LV95 [m]": "2567908",
+    "Coord. Nord LV95 [m]": "1259125",
+    "longitude": 7.012844799439688,
+    "latitude": 47.482102596320566,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  },
+  {
+    "id": 1419,
+    "Nom": "MIL_KELLER",
+    "Est": "2567903",
+    "Nord": "1259075",
+    "Site": [
+      "Grotte de Milandre"
+    ],
+    "Image": [],
+    "Projets": [],
+    "Dataloggers": [],
+    "Altitude": null,
+    "Description": "Water pressure monitoring",
+    "Date mise en place station": null,
+    "Active": "Inactif",
+    "Profondeur [m]": "0.00",
+    "Déploiement": [],
+    "n° dataloggers": "0",
+    "Dataloggers pour station": [],
+    "Data": [],
+    "Coord. Est LV95 [m]": "2567903",
+    "Coord. Nord LV95 [m]": "1259075",
+    "longitude": 7.012782075010867,
+    "latitude": 47.48165266069793,
+    "date_actualisation": "2026-12-18T13:52:59.470558+00:00"
+  }
+]
