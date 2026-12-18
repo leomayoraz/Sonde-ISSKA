@@ -157,15 +157,6 @@ def main():
 
             item[champ_baserow] = get_value(row.get(champ_baserow))
 
-        # Coordonnées renommées dans le JSON
-        item[colonnes["coordX"]] = get_value(
-            row.get(colonnes["coordXSource"])
-        )
-
-        item[colonnes["coordY"]] = get_value(
-            row.get(colonnes["coordYSource"])
-        )
-
         # Conversion des coordonnées
         item = convertir_coordonnees(item)
 
